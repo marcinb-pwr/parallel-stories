@@ -2,7 +2,7 @@
 
 *Author workspace · Contains week one spoilers*
 
-Fifteen [GitHub Copilot custom agents](https://docs.github.com/en/copilot/reference/custom-agents-configuration) live in `.github/agents/`. Select an agent by name in a client that supports repository agents. They run when invoked. There is no publishing job, timer or requirement to call every writer.
+Sixteen [GitHub Copilot custom agents](https://docs.github.com/en/copilot/reference/custom-agents-configuration) live in `.github/agents/`. Select an agent by name in a client that supports repository agents. They run when invoked. There is no publishing job, timer or requirement to call every writer.
 
 ## Try one exchange twice
 
@@ -29,6 +29,7 @@ Writers have the edit tool for new drafts when explicitly requested. They normal
 | [story-graph](../.github/agents/story-graph.agent.md) | A change, entity ID or writer and cutoff | Updated relationships, a history or one limited brief |
 | One or more writers below | Each writer’s own brief and any of their earlier material you want carried forward | Whatever they would leave behind, in whatever medium fits |
 | [rules-reviewer](../.github/agents/rules-reviewer.agent.md) | Drafts, their proposed placement and reading paths | Independent findings against [all eight rules](../RULES.md), with evidence and the smallest useful fixes |
+| [cross-references](../.github/agents/cross-references.agent.md) | A reported jump, a screenshot or a proposed change to the paths | Expected and actual stops, skipped entries and a trace of any deliberate jump |
 
 | Writer | Writer | Writer |
 | --- | --- | --- |
@@ -38,6 +39,24 @@ Writers have the edit tool for new drafts when explicitly requested. They normal
 | [gwen](../.github/agents/gwen.agent.md) · Gwen Okafor | [vic](../.github/agents/vic.agent.md) · Vic Russo | [edie](../.github/agents/edie.agent.md) · Edie Lowe |
 
 For a new incident, let **world-events** collect the facts and **story-graph** reconcile any changes. Give the relevant writers separate briefs. If somebody drafts a message, the recipient learns nothing until delivery is established. Record delivery and refresh just that person’s brief. Have **rules-reviewer** read the pieces in more than one order before editing the reader’s edition. The editor decides which proposals become events and which words appear in the book.
+
+## Check a reported skip
+
+Ask **cross-references** to trace the link from a heading, URL or screenshot. A diary follows each successive piece by one writer. A story follows the editor’s [numbered paths](../STORIES.md). The number in a footer opens the list at the current story. A Friday link can go straight to Sunday if the story already visited Saturday. A reachable heading can also be the wrong destination.
+
+The agent runs on request. The [Cross-references workflow](../.github/workflows/cross-references.yml) runs the mechanical checks on pull requests and pushes to main. It has read access and makes no edits.
+
+To check locally, run these from the root.
+
+```sh
+python3 -B author/navigation.py
+python3 -B author/story.py check
+python3 -B -m unittest discover -s author/tests
+```
+
+When editing Week 01, put one `<sub></sub>` placeholder after each new fragment. Keep its heading in elapsed order, including “first” and “second” for the repeated hour. Edit the numbered lists only when the intended story order changes. Some pieces are reachable through days and diaries alone.
+
+Run `python3 -B author/navigation.py --write` to rebuild the footers from those headings and lists. Check the diff, update the starting links in the README if necessary, then repeat the checks. The command leaves the index, manuscript text and world records alone. Compare a changed list with the previous edition so a simultaneous omission in the index and the footers gets a human review.
 
 ## Ask the graph
 

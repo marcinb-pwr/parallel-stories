@@ -32,7 +32,7 @@ Took the bread again. She came up left hand on the rail, right hand gathering up
 
 06.32 General. Two down. Had to call one of them back for the bread.
 
-<sub>[← Dev](03-wednesday.md#dev-2008) · [Dev →](05-friday.md#dev-1244) · [Two singles →](05-friday.md#dev-1244)</sub>
+<sub>[← Dev, Wed 20:08](03-wednesday.md#dev-2008) · [Dev → Fri 12:44](05-friday.md#dev-1244) | [5 of 11](../STORIES.md#two-singles) · [Two singles → Dev, Fri 12:44](05-friday.md#dev-1244)</sub>
 
 ## Nina 08:04
 
@@ -42,7 +42,7 @@ You know that walk you do when you’ve got two very full cups of tea
 
 That’s how you came all the way back up the street with your hands empty
 
-<sub>[← Nina](03-wednesday.md#nina-1816) · [Nina →](05-friday.md#nina-1746) · [The long way back →](04-thursday.md#sal-0806)</sub>
+<sub>[← Nina, Wed 18:16](03-wednesday.md#nina-1816) · [Nina → Fri 17:46](05-friday.md#nina-1746) | [2 of 14](../STORIES.md#the-long-way-back) · [The long way back → Sal, Thu 08:06](#sal-0806)</sub>
 
 ## Sal 08:06
 
@@ -68,7 +68,7 @@ Usually the door opens and there she is about six inches from my nose and I’m 
 
 I walked back ever so slowly. Even stopped to let a car out that was getting perfectly comfortable in a parking space.
 
-<sub>[← Sal](03-wednesday.md#sal-1412) · [Sal →](04-thursday.md#sal-0811) · [The long way back →](04-thursday.md#sal-0811)</sub>
+<sub>[← Sal, Wed 14:12](03-wednesday.md#sal-1412) · [Sal → Thu 08:11](#sal-0811) | [3 of 14](../STORIES.md#the-long-way-back) · [The long way back → Sal, Thu 08:11](#sal-0811)</sub>
 
 ## Sal 08:11
 
@@ -76,7 +76,7 @@ I walked back ever so slowly. Even stopped to let a car out that was getting per
 
 That was about as slow as I could go and still be coming towards you
 
-<sub>[← Sal](04-thursday.md#sal-0806) · [Sal →](04-thursday.md#sal-2218) · [The long way back →](01-monday.md#sal-1306)</sub>
+<sub>[← Sal, Thu 08:06](#sal-0806) · [Sal → Thu 22:18](#sal-2218) | [4 of 14](../STORIES.md#the-long-way-back) · [The long way back → Sal, Mon 13:06](01-monday.md#sal-1306)</sub>
 
 ## Ruth 08:12
 
@@ -84,7 +84,7 @@ That was about as slow as I could go and still be coming towards you
 
 Have you got an ordinary pillow going spare? I can bring one if you’ve still got those two that remember the shape of your head.
 
-<sub>[← Ruth](03-wednesday.md#ruth-2238) · [Ruth →](05-friday.md#ruth-0917) · [Half past five →](04-thursday.md#ben-1652)</sub>
+<sub>[← Ruth, Wed 22:38](03-wednesday.md#ruth-2238) · [Ruth → Fri 09:17](05-friday.md#ruth-0917) | [13 of 19](../STORIES.md#half-past-five) · [Half past five → Ben, Thu 16:52](#ben-1652)</sub>
 
 ## Edie 09:45
 
@@ -102,7 +102,7 @@ Via library
 
 I asked which end of the street and got told which end of the walk.
 
-<sub>[← Edie](03-wednesday.md#edie-2137) · [Edie →](07-sunday.md#edie-1220) · [The good side →](01-monday.md#edie-2100)</sub>
+<sub>[← Edie, Wed 21:37](03-wednesday.md#edie-2137) · [Edie → Sun 12:20](07-sunday.md#edie-1220) | [9 of 13](../STORIES.md#the-good-side) · [The good side → Edie, Mon 21:00](01-monday.md#edie-2100)</sub>
 
 ## Bea 13:15
 
@@ -138,7 +138,7 @@ Pat will you do this one? I want you to be able to tell she’s going to be on t
 
 You can go onto another ticket if you like.
 
-<sub>[← Bea](03-wednesday.md#bea-1235) · [Bea →](07-sunday.md#bea-1540) · [The good side →](03-wednesday.md#edie-1110)</sub>
+<sub>[← Bea, Wed 12:35](03-wednesday.md#bea-1235) · [Bea → Sun 15:40](07-sunday.md#bea-1540) | [5 of 13](../STORIES.md#the-good-side) · [The good side → Edie, Wed 11:10](03-wednesday.md#edie-1110)</sub>
 
 ## Kit 14:15
 
@@ -150,7 +150,7 @@ The new one is out of the hole punch. You have to turn it upside down and take t
 
 I’ve got it so you hear the pop a little bit after. I did that by accident. It’s like it’s gone all the way down inside him.
 
-<sub>[← Kit](03-wednesday.md#kit-1630) · [Kit →](05-friday.md#kit-0855) · [Take two →](05-friday.md#kit-0855)</sub>
+<sub>[← Kit, Wed 16:30](03-wednesday.md#kit-1630) · [Kit → Fri 08:55](05-friday.md#kit-0855) | [7 of 10](../STORIES.md#take-two) · [Take two → Kit, Fri 08:55](05-friday.md#kit-0855)</sub>
 
 ## Vic 16:00
 
@@ -166,7 +166,7 @@ I’ve got it so you hear the pop a little bit after. I did that by accident. It
 | 6.30 | Fran |
 | 7.00 | Fran |
 
-<sub>[← Vic](03-wednesday.md#vic-1903) · [Vic →](04-thursday.md#vic-2115) · [From the front row →](04-thursday.md#vic-2115)</sub>
+<sub>[← Vic, Wed 19:03](03-wednesday.md#vic-1903) · [Vic → Thu 21:15](#vic-2115) | [8 of 10](../STORIES.md#from-the-front-row) · [From the front row → Vic, Thu 21:15](#vic-2115)</sub>
 
 ## Ben 16:52
 
@@ -174,7 +174,7 @@ I’ve got it so you hear the pop a little bit after. I did that by accident. It
 
 Going to give tonight a miss. I’ve got Kit and I’m quite pleased to be back in my kitchen.
 
-<sub>[← Ben](03-wednesday.md#ben-0806) · [Ben →](05-friday.md#ben-1735) · [Half past five →](05-friday.md#ben-1735) · [Three nights →](05-friday.md#leon-2208)</sub>
+<sub>[← Ben, Wed 08:06](03-wednesday.md#ben-0806) · [Ben → Fri 17:35](05-friday.md#ben-1735) | [14 of 19](../STORIES.md#half-past-five) · [Half past five → Ben, Fri 17:35](05-friday.md#ben-1735) | [8 of 10](../STORIES.md#three-nights) · [Three nights → Leon, Fri 22:08](05-friday.md#leon-2208)</sub>
 
 ## Vic 21:15
 
@@ -196,7 +196,7 @@ I could feel by the flat of Fran’s hand on my back which way she was going to 
 
 Kept beating her to it.
 
-<sub>[← Vic](04-thursday.md#vic-1600) · [Vic →](07-sunday.md#vic-1108) · [From the front row →](07-sunday.md#vic-1108)</sub>
+<sub>[← Vic, Thu 16:00](#vic-1600) · [Vic → Sun 11:08](07-sunday.md#vic-1108) | [9 of 10](../STORIES.md#from-the-front-row) · [From the front row → Vic, Sun 11:08](07-sunday.md#vic-1108)</sub>
 
 ## Sal 22:18
 
@@ -208,7 +208,7 @@ I wanted to see what you’d done with your hair
 
 In fairness to Leon I’ve seldom seen him look lovelier
 
-<sub>[← Sal](04-thursday.md#sal-0811) · [Sal →](05-friday.md#sal-1746) · [The long way back →](05-friday.md#sal-1746)</sub>
+<sub>[← Sal, Thu 08:11](#sal-0811) · [Sal → Fri 17:46](05-friday.md#sal-1746) | [9 of 14](../STORIES.md#the-long-way-back) · [The long way back → Sal, Fri 17:46](05-friday.md#sal-1746)</sub>
 
 ## Leon 23:01
 
@@ -220,7 +220,7 @@ My old chest of drawers is in the little room. Pulled the bottom drawer out thre
 
 Had to undo it first.
 
-<sub>[← Leon](02-tuesday.md#leon-0110) · [Leon →](05-friday.md#leon-2208) · [Three nights →](04-thursday.md#ben-1652)</sub>
+<sub>[← Leon, Tue 01:10](02-tuesday.md#leon-0110) · [Leon → Fri 22:08](05-friday.md#leon-2208) | [7 of 10](../STORIES.md#three-nights) · [Three nights → Ben, Thu 16:52](#ben-1652)</sub>
 
 ---
 

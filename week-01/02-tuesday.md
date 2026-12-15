@@ -10,7 +10,7 @@ There’s a little brown spot under the point of Mum’s chin. Got a lovely view
 
 When we had to draw our mums at school I used to put it about halfway down her neck.
 
-<sub>[← Leon](01-monday.md#leon-2335) · [Leon →](04-thursday.md#leon-2301) · [From the front row →](01-monday.md#leon-1140)</sub>
+<sub>[← Leon, Mon 23:35](01-monday.md#leon-2335) · [Leon → Thu 23:01](04-thursday.md#leon-2301) | [1 of 10](../STORIES.md#from-the-front-row) · [From the front row → Leon, Mon 11:40](01-monday.md#leon-1140)</sub>
 
 ## Vic 08:12
 
@@ -18,7 +18,7 @@ When we had to draw our mums at school I used to put it about halfway down her n
 
 Moira do you know anybody who teaches ballroom who’s got the use of a room on a Thursday at six? Two beginners. We’d like to get going this week if we can. Keep it under your hat for a bit please.
 
-<sub>[← Vic](01-monday.md#vic-1925) · [Vic →](02-tuesday.md#vic-1610) · [From the front row →](03-wednesday.md#vic-1903)</sub>
+<sub>[← Vic, Mon 19:25](01-monday.md#vic-1925) · [Vic → Tue 16:10](#vic-1610) | [6 of 10](../STORIES.md#from-the-front-row) · [From the front row → Vic, Wed 19:03](03-wednesday.md#vic-1903)</sub>
 
 ## Nina 09:41
 
@@ -41,7 +41,7 @@ Thanks Nell. I’ll keep the lease as it is and try for somebody three nights a 
 
 In the tea room if you’ve got one please. I’m going to wait till I get it in writing from Nell. Thanks for offering.
 
-<sub>[← Nina](01-monday.md#nina-1638) · [Nina →](03-wednesday.md#nina-1221) · [Three nights →](03-wednesday.md#nina-1221)</sub>
+<sub>[← Nina, Mon 16:38](01-monday.md#nina-1638) · [Nina → Wed 12:21](03-wednesday.md#nina-1221) | [5 of 10](../STORIES.md#three-nights) · [Three nights → Nina, Wed 12:21](03-wednesday.md#nina-1221)</sub>
 
 ## Edie 10:00
 
@@ -58,7 +58,7 @@ Saturday’s the last late opening. Please put the date on it even if we run it 
 
 One reader since 2018 confirmed. My note’s gone through.
 
-<sub>[← Edie](01-monday.md#edie-2100) · [Edie →](03-wednesday.md#edie-1110)</sub>
+<sub>[← Edie, Mon 21:00](01-monday.md#edie-2100) · [Edie → Wed 11:10](03-wednesday.md#edie-1110)</sub>
 
 ## Dev 12:38
 
@@ -72,7 +72,7 @@ Would you leave me another note please saying which bit looks different. I’ve 
 
 And tell her to take a copy of it. A fortnight up against a window and that paper’s blank.
 
-<sub>[← Dev](01-monday.md#dev-1035) · [Dev →](03-wednesday.md#dev-0655) · [Two singles →](04-thursday.md#dev-0632)</sub>
+<sub>[← Dev, Mon 10:35](01-monday.md#dev-1035) · [Dev → Wed 06:55](03-wednesday.md#dev-0655) | [4 of 11](../STORIES.md#two-singles) · [Two singles → Dev, Thu 06:32](04-thursday.md#dev-0632)</sub>
 
 ## Bea 13:01
 
@@ -85,7 +85,7 @@ Things you could reasonably want from Stores
 1. ~~a store~~
 2. Tracing paper
 
-<sub>[← Bea](01-monday.md#bea-0725) · [Bea →](02-tuesday.md#bea-1846) · [The good side →](02-tuesday.md#bea-1846)</sub>
+<sub>[← Bea, Mon 07:25](01-monday.md#bea-0725) · [Bea → Tue 18:46](#bea-1846) | [2 of 13](../STORIES.md#the-good-side) · [The good side → Bea, Tue 18:46](#bea-1846)</sub>
 
 ## Vic 16:10
 
@@ -97,7 +97,7 @@ Tried it with the ends off a bunch of stocks. They float up and all go over on t
 
 Bring the tea strainer from home to get them out again.
 
-<sub>[← Vic](02-tuesday.md#vic-0812) · [Vic →](03-wednesday.md#vic-1903)</sub>
+<sub>[← Vic, Tue 08:12](#vic-0812) · [Vic → Wed 19:03](03-wednesday.md#vic-1903)</sub>
 
 ## Kit 18:17
 
@@ -114,7 +114,7 @@ Hang on I’m getting that bit of the glass out of your way.
 
 Right. Just the once.
 
-<sub>[← Kit](01-monday.md#kit-1834) · [Kit →](03-wednesday.md#kit-1630) · [Take two →](03-wednesday.md#kit-1630)</sub>
+<sub>[← Kit, Mon 18:34](01-monday.md#kit-1834) · [Kit → Wed 16:30](03-wednesday.md#kit-1630) | [5 of 10](../STORIES.md#take-two) · [Take two → Kit, Wed 16:30](03-wednesday.md#kit-1630)</sub>
 
 ## Bea 18:46
 
@@ -128,7 +128,7 @@ Right. Just the once.
 
 look who i am from the back
 
-<sub>[← Bea](02-tuesday.md#bea-1301) · [Bea →](03-wednesday.md#bea-1235) · [The good side →](03-wednesday.md#bea-1235)</sub>
+<sub>[← Bea, Tue 13:01](#bea-1301) · [Bea → Wed 12:35](03-wednesday.md#bea-1235) | [3 of 13](../STORIES.md#the-good-side) · [The good side → Bea, Wed 12:35](03-wednesday.md#bea-1235)</sub>
 
 ## June 22:30
 
@@ -138,7 +138,7 @@ What I said was Wait till they’ve all gone and I’ll ask you properly.
 
 For years I thought that was rather a lovely thing to have said.
 
-<sub>[← June](01-monday.md#june-1211) · [June →](03-wednesday.md#june-1030) · [The last couple →](05-friday.md#june-2115)</sub>
+<sub>[← June, Mon 12:11](01-monday.md#june-1211) · [June → Wed 10:30](03-wednesday.md#june-1030) | [7 of 11](../STORIES.md#the-last-couple) · [The last couple → June, Fri 21:15](05-friday.md#june-2115)</sub>
 
 ---
 

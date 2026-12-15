@@ -10,7 +10,7 @@ Bell St. One to Station. Suitcase had to go in the chair space. Asked her to sta
 
 01.24 Station. Down to help her off. There’s a little pedal on those now you can put your foot on to lock the wheels. She showed me once we had it out on the pavement.
 
-<sub>[← Dev](05-friday.md#dev-1244) · [Dev →](07-sunday.md#dev-0159-first) · [Two singles →](07-sunday.md#dev-0159-first)</sub>
+<sub>[← Dev, Fri 12:44](05-friday.md#dev-1244) · [Dev → Sun 01:59 first](#dev-0159-first) | [8 of 11](../STORIES.md#two-singles) · [Two singles → Dev, Sun 01:59 first](#dev-0159-first)</sub>
 
 ## Gwen 01:48 first
 
@@ -18,7 +18,7 @@ Bell St. One to Station. Suitcase had to go in the chair space. Asked her to sta
 
 I’ve eaten hers as well
 
-<sub>[← Gwen](06-saturday.md#gwen-1832) · [Gwen →](07-sunday.md#gwen-0106-second) · [An extra turn →](07-sunday.md#gwen-0106-second)</sub>
+<sub>[← Gwen, Sat 18:32](06-saturday.md#gwen-1832) · [Gwen → Sun 01:06 second](#gwen-0106-second) | [2 of 7](../STORIES.md#an-extra-turn) · [An extra turn → Gwen, Sun 01:06 second](#gwen-0106-second)</sub>
 
 ## Dev 01:59 first
 
@@ -26,7 +26,7 @@ I’ve eaten hers as well
 
 End of Bell St. Cab clock went straight to 01.00. Machine a good forty seconds after it. Left wristwatch alone.
 
-<sub>[← Dev](07-sunday.md#dev-0117-first) · [Dev →](07-sunday.md#dev-0117-second) · [Two singles →](07-sunday.md#dev-0117-second)</sub>
+<sub>[← Dev, Sun 01:17 first](#dev-0117-first) · [Dev → Sun 01:17 second](#dev-0117-second) | [9 of 11](../STORIES.md#two-singles) · [Two singles → Dev, Sun 01:17 second](#dev-0117-second)</sub>
 
 ## Gwen 01:06 second
 
@@ -34,7 +34,7 @@ End of Bell St. Cab clock went straight to 01.00. Machine a good forty seconds a
 
 Thieving cow
 
-<sub>[← Gwen](07-sunday.md#gwen-0148-first) · [Gwen →](07-sunday.md#gwen-1023) · [An extra turn →](01-monday.md#gwen-0806)</sub>
+<sub>[← Gwen, Sun 01:48 first](#gwen-0148-first) · [Gwen → Sun 10:23](#gwen-1023) | [3 of 7](../STORIES.md#an-extra-turn) · [An extra turn → Gwen, Mon 08:06](01-monday.md#gwen-0806)</sub>
 
 ## Dev 01:17 second
 
@@ -52,7 +52,7 @@ I said yes.
 
 I wish now I’d asked her.
 
-<sub>[← Dev](07-sunday.md#dev-0159-first) · [Dev →](07-sunday.md#dev-0552) · [Two singles →](07-sunday.md#dev-0552)</sub>
+<sub>[← Dev, Sun 01:59 first](#dev-0159-first) · [Dev → Sun 05:52](#dev-0552) | [10 of 11](../STORIES.md#two-singles) · [Two singles → Dev, Sun 05:52](#dev-0552)</sub>
 
 ## Dev 05:52
 
@@ -62,7 +62,7 @@ Have you still got the first one Jan where I’ve got my eyes shut
 
 It’s the only one you can actually see his hand taking the card
 
-<sub>[← Dev](07-sunday.md#dev-0117-second) · [All diaries](../README.md#diaries) · [End of Two singles](../README.md#stories)</sub>
+<sub>[← Dev, Sun 01:17 second](#dev-0117-second) · [All diaries](../README.md#diaries) | [11 of 11](../STORIES.md#two-singles) · [End of Two singles](../README.md#stories)</sub>
 
 ## Sal 09:29
 
@@ -70,7 +70,7 @@ It’s the only one you can actually see his hand taking the card
 
 I’m going round the block once more and if I’m still early after that I’m afraid you’re having me early
 
-<sub>[← Sal](06-saturday.md#sal-1132) · [All diaries](../README.md#diaries) · [The long way back →](07-sunday.md#nina-0932)</sub>
+<sub>[← Sal, Sat 11:32](06-saturday.md#sal-1132) · [All diaries](../README.md#diaries) | [13 of 14](../STORIES.md#the-long-way-back) · [The long way back → Nina, Sun 09:32](#nina-0932)</sub>
 
 ## Nina 09:32
 
@@ -78,7 +78,7 @@ I’m going round the block once more and if I’m still early after that I’m 
 
 If you’re early you can knock. I’ve been sitting on the stairs in my coat since quarter past.
 
-<sub>[← Nina](06-saturday.md#nina-1548) · [All diaries](../README.md#diaries) · [End of The long way back](../README.md#stories)</sub>
+<sub>[← Nina, Sat 15:48](06-saturday.md#nina-1548) · [All diaries](../README.md#diaries) | [14 of 14](../STORIES.md#the-long-way-back) · [End of The long way back](../README.md#stories)</sub>
 
 ## June 10:04
 
@@ -88,7 +88,7 @@ Could you find out if there’s anywhere your end does an afternoon dance
 
 I could come over on Thursdays
 
-<sub>[← June](06-saturday.md#june-2202) · [All diaries](../README.md#diaries) · [End of The last couple](../README.md#stories)</sub>
+<sub>[← June, Sat 22:02](06-saturday.md#june-2202) · [All diaries](../README.md#diaries) | [11 of 11](../STORIES.md#the-last-couple) · [End of The last couple](../README.md#stories)</sub>
 
 ## Gwen 10:23
 
@@ -106,7 +106,7 @@ I’d brought my swimming things along today in case it was all over by ten past
 
 At twenty to ten when I asked Yvonne if I could kiss her I had the little foil lid off the butter stuck to the heel of my hand.
 
-<sub>[← Gwen](07-sunday.md#gwen-0106-second) · [All diaries](../README.md#diaries) · [End of An extra turn](../README.md#stories)</sub>
+<sub>[← Gwen, Sun 01:06 second](#gwen-0106-second) · [All diaries](../README.md#diaries) | [7 of 7](../STORIES.md#an-extra-turn) · [End of An extra turn](../README.md#stories)</sub>
 
 ## Vic 11:08
 
@@ -118,7 +118,7 @@ Don’t tell me you’re going to look.
 
 I’ve been sitting out here in the van with the mirror down and it turns out just before I go up for it I shut my eyes.
 
-<sub>[← Vic](04-thursday.md#vic-2115) · [All diaries](../README.md#diaries) · [End of From the front row](../README.md#stories)</sub>
+<sub>[← Vic, Thu 21:15](04-thursday.md#vic-2115) · [All diaries](../README.md#diaries) | [10 of 10](../STORIES.md#from-the-front-row) · [End of From the front row](../README.md#stories)</sub>
 
 ## Edie 12:20
 
@@ -134,7 +134,7 @@ Blow this bit up again if you ever get the chance, Cal. I want to see if that’
 
 I used to have to change hands with the bin bag to get past one of those.
 
-<sub>[← Edie](04-thursday.md#edie-0945) · [All diaries](../README.md#diaries) · [The good side →](07-sunday.md#bea-1540)</sub>
+<sub>[← Edie, Thu 09:45](04-thursday.md#edie-0945) · [All diaries](../README.md#diaries) | [12 of 13](../STORIES.md#the-good-side) · [The good side → Bea, Sun 15:40](#bea-1540)</sub>
 
 ## Bea 15:40
 
@@ -144,7 +144,7 @@ Six goes at Fran from the front.
 
 In five of them I’ve been very fair about my ears.
 
-<sub>[← Bea](04-thursday.md#bea-1315) · [All diaries](../README.md#diaries) · [End of The good side](../README.md#stories)</sub>
+<sub>[← Bea, Thu 13:15](04-thursday.md#bea-1315) · [All diaries](../README.md#diaries) | [13 of 13](../STORIES.md#the-good-side) · [End of The good side](../README.md#stories)</sub>
 
 ## Ruth 16:48
 
@@ -158,7 +158,7 @@ There’s a downstairs one with a little paved yard you get to down three steps 
 
 I’ve just seen what I’ve done. I’ve got Ben’s wages coming in at both houses.
 
-<sub>[← Ruth](05-friday.md#ruth-0917) · [Ruth →](07-sunday.md#ruth-2014) · [Half past five →](07-sunday.md#ben-2010)</sub>
+<sub>[← Ruth, Fri 09:17](05-friday.md#ruth-0917) · [Ruth → Sun 20:14](#ruth-2014) | [16 of 19](../STORIES.md#half-past-five) · [Half past five → Ben, Sun 20:10](#ben-2010)</sub>
 
 ## Kit 17:42
 
@@ -168,7 +168,7 @@ Mum I’ve sent you my film. Can you leave it a minute and get Auntie Mags to ri
 
 If she wants to see it too you can prop hers up in the little toast rack. The end one’s wider.
 
-<sub>[← Kit](06-saturday.md#kit-1532) · [All diaries](../README.md#diaries) · [End of Take two](../README.md#stories)</sub>
+<sub>[← Kit, Sat 15:32](06-saturday.md#kit-1532) · [All diaries](../README.md#diaries) | [10 of 10](../STORIES.md#take-two) · [End of Take two](../README.md#stories)</sub>
 
 ## Ben 20:10
 
@@ -176,7 +176,7 @@ If she wants to see it too you can prop hers up in the little toast rack. The en
 
 What time are you coming home?
 
-<sub>[← Ben](05-friday.md#ben-2217) · [Ben →](07-sunday.md#ben-2025) · [Half past five →](07-sunday.md#ruth-2014)</sub>
+<sub>[← Ben, Fri 22:17](05-friday.md#ben-2217) · [Ben → Sun 20:25](#ben-2025) | [17 of 19](../STORIES.md#half-past-five) · [Half past five → Ruth, Sun 20:14](#ruth-2014)</sub>
 
 ## Ruth 20:14
 
@@ -192,7 +192,7 @@ I’d like to get in with you for a bit before we have to get up.
 
 Would you put the chain on tonight please. I know I said to leave it off but I’d sooner have to ring the bell if I change my mind again.
 
-<sub>[← Ruth](07-sunday.md#ruth-1648) · [All diaries](../README.md#diaries) · [Half past five →](07-sunday.md#ben-2025)</sub>
+<sub>[← Ruth, Sun 16:48](#ruth-1648) · [All diaries](../README.md#diaries) | [18 of 19](../STORIES.md#half-past-five) · [Half past five → Ben, Sun 20:25](#ben-2025)</sub>
 
 ## Ben 20:25
 
@@ -204,7 +204,7 @@ It’s on. Try my phone first whatever time you get here. I’ll come down.
 
 I’d like that too. Could we leave talking about the week till we’re up and dressed please
 
-<sub>[← Ben](07-sunday.md#ben-2010) · [All diaries](../README.md#diaries) · [End of Half past five](../README.md#stories)</sub>
+<sub>[← Ben, Sun 20:10](#ben-2010) · [All diaries](../README.md#diaries) | [19 of 19](../STORIES.md#half-past-five) · [End of Half past five](../README.md#stories)</sub>
 
 ---
 

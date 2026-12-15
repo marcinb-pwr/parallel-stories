@@ -8,7 +8,7 @@
 
 Miss Flynn could you stop at Wednesday till I’ve shown you my film please.
 
-<sub>[← Kit](04-thursday.md#kit-1415) · [Kit →](05-friday.md#kit-1510) · [Take two →](05-friday.md#kit-1510)</sub>
+<sub>[← Kit, Thu 14:15](04-thursday.md#kit-1415) · [Kit → Fri 15:10](#kit-1510) | [8 of 10](../STORIES.md#take-two) · [Take two → Kit, Fri 15:10](#kit-1510)</sub>
 
 ## Ruth 09:17
 
@@ -20,7 +20,7 @@ Was it you got my cozzie out of the spinner and hung it up for me? Thank you if 
 
 Would you have known which was my peg if somebody’d asked you?
 
-<sub>[← Ruth](04-thursday.md#ruth-0812) · [Ruth →](07-sunday.md#ruth-1648)</sub>
+<sub>[← Ruth, Thu 08:12](04-thursday.md#ruth-0812) · [Ruth → Sun 16:48](07-sunday.md#ruth-1648)</sub>
 
 ## Dev 12:44
 
@@ -36,7 +36,7 @@ Date first noticed — don’t know
 
 Last mention I can find is *Bell St. Someone’s put the cushion back.*
 
-<sub>[← Dev](04-thursday.md#dev-0632) · [Dev →](07-sunday.md#dev-0117-first) · [Two singles →](03-wednesday.md#dev-0655)</sub>
+<sub>[← Dev, Thu 06:32](04-thursday.md#dev-0632) · [Dev → Sun 01:17 first](07-sunday.md#dev-0117-first) | [6 of 11](../STORIES.md#two-singles) · [Two singles → Dev, Wed 06:55](03-wednesday.md#dev-0655)</sub>
 
 ## Kit 15:10
 
@@ -46,7 +46,7 @@ Miss Flynn said watch her while it’s on so I watched the lady she got in to se
 
 It’s quite hard because just when it gets to the bit you want to see if they see you want to see it too.
 
-<sub>[← Kit](05-friday.md#kit-0855) · [Kit →](06-saturday.md#kit-1532) · [Take two →](07-sunday.md#kit-1742)</sub>
+<sub>[← Kit, Fri 08:55](#kit-0855) · [Kit → Sat 15:32](06-saturday.md#kit-1532) | [9 of 10](../STORIES.md#take-two) · [Take two → Kit, Sun 17:42](07-sunday.md#kit-1742)</sub>
 
 ## Ben 17:35
 
@@ -56,7 +56,7 @@ Starling singing on the chimney pot opposite. A long high whistle on a level not
 
 I came upstairs for a clean tea towel. I’ve been up here the best part of half an hour.
 
-<sub>[← Ben](04-thursday.md#ben-1652) · [Ben →](05-friday.md#ben-2217) · [Half past five →](07-sunday.md#ruth-1648)</sub>
+<sub>[← Ben, Thu 16:52](04-thursday.md#ben-1652) · [Ben → Fri 22:17](#ben-2217) | [15 of 19](../STORIES.md#half-past-five) · [Half past five → Ruth, Sun 16:48](07-sunday.md#ruth-1648)</sub>
 
 ## Nina 17:46
 
@@ -64,7 +64,7 @@ I came upstairs for a clean tea towel. I’ve been up here the best part of half
 
 Can I take you out on Sunday? I had my hand halfway out of my pocket yesterday to take yours when the spoon came out.
 
-<sub>[← Nina](04-thursday.md#nina-0804) · [Nina →](05-friday.md#nina-1802) · [The long way back →](04-thursday.md#nina-0804)</sub>
+<sub>[← Nina, Thu 08:04](04-thursday.md#nina-0804) · [Nina → Fri 18:02](#nina-1802) | [1 of 14](../STORIES.md#the-long-way-back) · [The long way back → Nina, Thu 08:04](04-thursday.md#nina-0804)</sub>
 
 ## Sal 17:46
 
@@ -102,7 +102,7 @@ I’ve put a big dirty thumbprint on the bit about your hand and when I went to 
 
 He’s well
 
-<sub>[← Sal](04-thursday.md#sal-2218) · [Sal →](06-saturday.md#sal-1132) · [The long way back →](05-friday.md#nina-1802)</sub>
+<sub>[← Sal, Thu 22:18](04-thursday.md#sal-2218) · [Sal → Sat 11:32](06-saturday.md#sal-1132) | [10 of 14](../STORIES.md#the-long-way-back) · [The long way back → Nina, Fri 18:02](#nina-1802)</sub>
 
 ## Nina 18:02
 
@@ -110,7 +110,7 @@ He’s well
 
 Twenty to ten. Come up and knock. I’ll see to it you get the right girl this time.
 
-<sub>[← Nina](05-friday.md#nina-1746) · [Nina →](06-saturday.md#nina-1036) · [The long way back →](06-saturday.md#sal-1132)</sub>
+<sub>[← Nina, Fri 17:46](#nina-1746) · [Nina → Sat 10:36](06-saturday.md#nina-1036) | [11 of 14](../STORIES.md#the-long-way-back) · [The long way back → Sal, Sat 11:32](06-saturday.md#sal-1132)</sub>
 
 ## June 21:15
 
@@ -118,7 +118,7 @@ Twenty to ten. Come up and knock. I’ll see to it you get the right girl this t
 
 At beginners you move one along to the right every time the music stops. You could dance with the whole of Noobia without having to ask.
 
-<sub>[← June](03-wednesday.md#june-1030) · [June →](06-saturday.md#june-2202) · [The last couple →](06-saturday.md#june-2202)</sub>
+<sub>[← June, Wed 10:30](03-wednesday.md#june-1030) · [June → Sat 22:02](06-saturday.md#june-2202) | [8 of 11](../STORIES.md#the-last-couple) · [The last couple → June, Sat 22:02](06-saturday.md#june-2202)</sub>
 
 ## Leon 22:08
 
@@ -134,7 +134,7 @@ I miss watching a film with you standing in the doorway for the last hour of it 
 
 Quite happy to take a turn standing up
 
-<sub>[← Leon](04-thursday.md#leon-2301) · [Leon →](06-saturday.md#leon-0914) · [Three nights →](05-friday.md#ben-2217)</sub>
+<sub>[← Leon, Thu 23:01](04-thursday.md#leon-2301) · [Leon → Sat 09:14](06-saturday.md#leon-0914) | [9 of 10](../STORIES.md#three-nights) · [Three nights → Ben, Fri 22:17](#ben-2217)</sub>
 
 ## Ben 22:17
 
@@ -146,7 +146,7 @@ Yes please. How late is it when you shut these days?
 
 You can have your tea here if it gets you here any earlier
 
-<sub>[← Ben](05-friday.md#ben-1735) · [Ben →](07-sunday.md#ben-2010) · [End of Three nights](../README.md#stories)</sub>
+<sub>[← Ben, Fri 17:35](#ben-1735) · [Ben → Sun 20:10](07-sunday.md#ben-2010) | [10 of 10](../STORIES.md#three-nights) · [End of Three nights](../README.md#stories)</sub>
 
 ---
 

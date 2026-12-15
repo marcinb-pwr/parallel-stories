@@ -27,7 +27,7 @@ Dated and signed, staff no.
 
 Second go I’d put the loaf on my knees to have both hands free.
 
-<sub>[Dev →](01-monday.md#dev-1035) · [Two singles →](01-monday.md#dev-1035)</sub>
+<sub>[Dev → Mon 10:35](#dev-1035) | [1 of 11](../STORIES.md#two-singles) · [Two singles → Dev, Mon 10:35](#dev-1035)</sub>
 
 ## Ben 07:10
 
@@ -37,7 +37,7 @@ Blackbird ♀ under the hedge, flicking wet leaves aside with her bill. One went
 
 I put the bag down on the toes of my left shoe. There are four little brass feet on the bottom and I’d already made that noise once.
 
-<sub>[Ben →](01-monday.md#ben-0724) · [Half past five →](01-monday.md#ruth-0806)</sub>
+<sub>[Ben → Mon 07:24](#ben-0724) | [1 of 19](../STORIES.md#half-past-five) · [Half past five → Ruth, Mon 08:06](#ruth-0806)</sub>
 
 ## Ben 07:24
 
@@ -49,7 +49,7 @@ Could we tell Kit together when I get back from school? I can be home by four. I
 
 I’d like to work out with you which evenings I can come and do the fish so we can say when. Otherwise I can see them all lined up on the table every night.
 
-<sub>[← Ben](01-monday.md#ben-0710) · [Ben →](01-monday.md#ben-0741)</sub>
+<sub>[← Ben, Mon 07:10](#ben-0710) · [Ben → Mon 07:41](#ben-0741)</sub>
 
 ## Bea 07:25
 
@@ -93,7 +93,7 @@ I can do Thursdays
 
 For ~~the other~~ the kid who draws on the backs of the menus
 
-<sub>[Bea →](02-tuesday.md#bea-1301) · [The good side →](02-tuesday.md#bea-1301)</sub>
+<sub>[Bea → Tue 13:01](02-tuesday.md#bea-1301) | [1 of 13](../STORIES.md#the-good-side) · [The good side → Bea, Tue 13:01](02-tuesday.md#bea-1301)</sub>
 
 ## Ben 07:41
 
@@ -105,7 +105,7 @@ Could I sleep on your sofa tonight? I’ve asked Ruth for a week apart.
 
 I’ve got money for a room. I just think I’d quite like to hear you going about the place.
 
-<sub>[← Ben](01-monday.md#ben-0724) · [Ben →](01-monday.md#ben-0826) · [Half past five →](01-monday.md#nina-0754) · [Three nights →](01-monday.md#nina-0754)</sub>
+<sub>[← Ben, Mon 07:24](#ben-0724) · [Ben → Mon 08:26](#ben-0826) | [5 of 19](../STORIES.md#half-past-five) · [Half past five → Nina, Mon 07:54](#nina-0754) | [3 of 10](../STORIES.md#three-nights) · [Three nights → Nina, Mon 07:54](#nina-0754)</sub>
 
 ## Nina 07:42
 
@@ -117,7 +117,7 @@ WOULD THE LAST COUPLE PLEASE SWITCH OFF THE HALL LIGHT
 
 How long do you suppose you got at the switch to talk it over
 
-<sub>[Nina →](01-monday.md#nina-0754) · [The last couple →](01-monday.md#june-0918)</sub>
+<sub>[Nina → Mon 07:54](#nina-0754) | [5 of 11](../STORIES.md#the-last-couple) · [The last couple → June, Mon 09:18](#june-0918)</sub>
 
 ## Nina 07:54
 
@@ -127,7 +127,7 @@ Yes love. If you’ve still got your key go straight up. Otherwise I’m in at h
 
 You can have the little room if you want a bed. You can hear me butter toast from in there.
 
-<sub>[← Nina](01-monday.md#nina-0742) · [Nina →](01-monday.md#nina-1230) · [Half past five →](01-monday.md#ruth-1009) · [Three nights →](02-tuesday.md#nina-0941)</sub>
+<sub>[← Nina, Mon 07:42](#nina-0742) · [Nina → Mon 12:30](#nina-1230) | [6 of 19](../STORIES.md#half-past-five) · [Half past five → Ruth, Mon 10:09](#ruth-1009) | [4 of 10](../STORIES.md#three-nights) · [Three nights → Nina, Tue 09:41](02-tuesday.md#nina-0941)</sub>
 
 ## Ruth 08:06
 
@@ -143,7 +143,7 @@ Ben told me yesterday that sometimes when I ring to say I’ll be late getting h
 
 He asked for a week and I told him to pack and by the time I’d got into bed beside him I’d pretty well settled on the back stairs by the bakery. There’s a lovely long window there and you can see right down into the bus station.
 
-<sub>[Ruth →](01-monday.md#ruth-0819) · [Half past five →](01-monday.md#ruth-0819)</sub>
+<sub>[Ruth → Mon 08:19](#ruth-0819) | [2 of 19](../STORIES.md#half-past-five) · [Half past five → Ruth, Mon 08:19](#ruth-0819)</sub>
 
 ## Gwen 08:06
 
@@ -165,7 +165,7 @@ In the end I said I was starving and of course that put me on the wrong side of 
 
 I did get to say the whole thing out loud sitting doing up my shoe next to the cardigan outside maternity. Still got its little Back in ten minutes ticket on. I think it’s doing a double.
 
-<sub>[Gwen →](01-monday.md#gwen-1621) · [An extra turn →](01-monday.md#gwen-1621)</sub>
+<sub>[Gwen → Mon 16:21](#gwen-1621) | [4 of 7](../STORIES.md#an-extra-turn) · [An extra turn → Gwen, Mon 16:21](#gwen-1621)</sub>
 
 ## Ruth 08:19
 
@@ -177,7 +177,7 @@ Could I come round straight from work and have my tea with you tonight? I need t
 
 I’ve asked Mags if I can go round there for tea. I’d like to be the one who goes away for the week. Can I ring you at ten?
 
-<sub>[← Ruth](01-monday.md#ruth-0806) · [Ruth →](01-monday.md#ruth-1009) · [Half past five →](01-monday.md#ben-0826)</sub>
+<sub>[← Ruth, Mon 08:06](#ruth-0806) · [Ruth → Mon 10:09](#ruth-1009) | [3 of 19](../STORIES.md#half-past-five) · [Half past five → Ben, Mon 08:26](#ben-0826)</sub>
 
 ## Ben 08:26
 
@@ -189,7 +189,7 @@ Yes, ring at ten.
 
 I do want to go, Ruth. I want to be somewhere at half past five and think I might stay another hour.
 
-<sub>[← Ben](01-monday.md#ben-0741) · [Ben →](01-monday.md#ben-1846) · [Half past five →](01-monday.md#ben-0741)</sub>
+<sub>[← Ben, Mon 07:41](#ben-0741) · [Ben → Mon 18:46](#ben-1846) | [4 of 19](../STORIES.md#half-past-five) · [Half past five → Ben, Mon 07:41](#ben-0741)</sub>
 
 ## June 09:18
 
@@ -207,7 +207,7 @@ Third gap in the banisters up from the turn. Sitting here at the table thinking 
 
 I’d started off writing How are the legs again.
 
-<sub>[June →](01-monday.md#june-1211) · [The last couple →](02-tuesday.md#june-2230)</sub>
+<sub>[June → Mon 12:11](#june-1211) | [6 of 11](../STORIES.md#the-last-couple) · [The last couple → June, Tue 22:30](02-tuesday.md#june-2230)</sub>
 
 ## Ruth 10:09
 
@@ -215,7 +215,7 @@ I’d started off writing How are the legs again.
 
 I’m going to have to be home for tea after all. Could I ring you at lunch? I was going to ask you for a bed for four nights starting Thursday. Saturday’s the one I’d particularly like if you can’t do the lot.
 
-<sub>[← Ruth](01-monday.md#ruth-0819) · [Ruth →](03-wednesday.md#ruth-0942) · [Half past five →](01-monday.md#nina-1230)</sub>
+<sub>[← Ruth, Mon 08:19](#ruth-0819) · [Ruth → Wed 09:42](03-wednesday.md#ruth-0942) | [7 of 19](../STORIES.md#half-past-five) · [Half past five → Nina, Mon 12:30](#nina-1230)</sub>
 
 ## Edie 10:16
 
@@ -237,7 +237,7 @@ Please don’t recall it on my account. If you’re able to pass a note on to th
 >
 > If you fancy talking to me for the paper, ring the Post and ask for Edie. I’m in every morning this week.
 
-<sub>[Edie →](01-monday.md#edie-2100) · [The good side →](03-wednesday.md#edie-1405)</sub>
+<sub>[Edie → Mon 21:00](#edie-2100) | [7 of 13](../STORIES.md#the-good-side) · [The good side → Edie, Wed 14:05](03-wednesday.md#edie-1405)</sub>
 
 ## Dev 10:35
 
@@ -245,7 +245,7 @@ Please don’t recall it on my account. If you’re able to pass a note on to th
 
 Tried the reach. With my belt on I can just get the tips of my fingers to the near rail.
 
-<sub>[← Dev](01-monday.md#dev-0616) · [Dev →](02-tuesday.md#dev-1238) · [Two singles →](03-wednesday.md#gwen-1943)</sub>
+<sub>[← Dev, Mon 06:16](#dev-0616) · [Dev → Tue 12:38](02-tuesday.md#dev-1238) | [2 of 11](../STORIES.md#two-singles) · [Two singles → Gwen, Wed 19:43](03-wednesday.md#gwen-1943)</sub>
 
 ## Leon 11:40
 
@@ -269,7 +269,7 @@ When I used to do the stairs for company did I ever come back up with anything? 
 
 Can I have the long table up there tonight and something to go over it right down to the floor on the audience side? I’ll come in at seven and do it
 
-<sub>[Leon →](01-monday.md#leon-1849) · [From the front row →](01-monday.md#june-1211)</sub>
+<sub>[Leon → Mon 18:49](#leon-1849) | [2 of 10](../STORIES.md#from-the-front-row) · [From the front row → June, Mon 12:11](#june-1211)</sub>
 
 ## Vic 12:03
 
@@ -281,7 +281,7 @@ Love have you got music arranged for when we take our break at the reception
 
 What I meant to ask you was will you have a dance with me
 
-<sub>[Vic →](01-monday.md#vic-1925) · [From the front row →](02-tuesday.md#vic-0812)</sub>
+<sub>[Vic → Mon 19:25](#vic-1925) | [5 of 10](../STORIES.md#from-the-front-row) · [From the front row → Vic, Tue 08:12](02-tuesday.md#vic-0812)</sub>
 
 ## June 12:11
 
@@ -293,7 +293,7 @@ I had to wait till you were nearly all the way back up
 
 Do you need me for that
 
-<sub>[← June](01-monday.md#june-0918) · [June →](02-tuesday.md#june-2230) · [From the front row →](01-monday.md#leon-2335)</sub>
+<sub>[← June, Mon 09:18](#june-0918) · [June → Tue 22:30](02-tuesday.md#june-2230) | [3 of 10](../STORIES.md#from-the-front-row) · [From the front row → Leon, Mon 23:35](#leon-2335)</sub>
 
 ## Nina 12:30
 
@@ -318,7 +318,7 @@ Yes, stay till Thursday afternoon. Give me 45 for the three nights. I’ve no id
 
 Have I got the right end of this about Thursday? Is Ruth expecting to come here?
 
-<sub>[← Nina](01-monday.md#nina-0754) · [Nina →](01-monday.md#nina-1328) · [Half past five →](01-monday.md#ben-1846) · [Three nights →](01-monday.md#ben-0741)</sub>
+<sub>[← Nina, Mon 07:54](#nina-0754) · [Nina → Mon 13:28](#nina-1328) | [8 of 19](../STORIES.md#half-past-five) · [Half past five → Ben, Mon 18:46](#ben-1846) | [2 of 10](../STORIES.md#three-nights) · [Three nights → Ben, Mon 07:41](#ben-0741)</sub>
 
 ## Sal 13:06
 
@@ -342,7 +342,7 @@ I took it off the bunch to give it back to Nina.
 
 What happened was I got up there half an hour early that Thursday and had such a lovely half hour I thought I’d try for forty minutes the week after.
 
-<sub>[Sal →](01-monday.md#sal-1324) · [The long way back →](01-monday.md#sal-1324)</sub>
+<sub>[Sal → Mon 13:24](#sal-1324) | [5 of 14](../STORIES.md#the-long-way-back) · [The long way back → Sal, Mon 13:24](#sal-1324)</sub>
 
 ## Sal 13:24
 
@@ -354,7 +354,7 @@ Fancy going out for breakfast Thursday, you and me? I could meet you downstairs.
 
 Just to save us another six Thursdays I mean a date.
 
-<sub>[← Sal](01-monday.md#sal-1306) · [Sal →](01-monday.md#sal-1329) · [The long way back →](01-monday.md#nina-1328)</sub>
+<sub>[← Sal, Mon 13:06](#sal-1306) · [Sal → Mon 13:29](#sal-1329) | [6 of 14](../STORIES.md#the-long-way-back) · [The long way back → Nina, Mon 13:28](#nina-1328)</sub>
 
 ## Nina 13:28
 
@@ -368,7 +368,7 @@ Yes. Seven downstairs by Rina’s? I’d like time to walk a bit with you before
 
 Twice I’ve taken my hair down specially to answer the door to you
 
-<sub>[← Nina](01-monday.md#nina-1230) · [Nina →](01-monday.md#nina-1638) · [The long way back →](01-monday.md#sal-1329)</sub>
+<sub>[← Nina, Mon 12:30](#nina-1230) · [Nina → Mon 16:38](#nina-1638) | [7 of 14](../STORIES.md#the-long-way-back) · [The long way back → Sal, Mon 13:29](#sal-1329)</sub>
 
 ## Sal 13:29
 
@@ -384,7 +384,7 @@ Remember when I went all the way home for a long screwdriver
 
 That was to change my blouse
 
-<sub>[← Sal](01-monday.md#sal-1324) · [Sal →](01-monday.md#sal-1850) · [The long way back →](04-thursday.md#sal-2218)</sub>
+<sub>[← Sal, Mon 13:24](#sal-1324) · [Sal → Mon 18:50](#sal-1850) | [8 of 14](../STORIES.md#the-long-way-back) · [The long way back → Sal, Thu 22:18](04-thursday.md#sal-2218)</sub>
 
 ## Gwen 16:21
 
@@ -400,7 +400,7 @@ Dad had my Yvonne round.
 
 I’m quite good at leaving the my off when I’m talking.
 
-<sub>[← Gwen](01-monday.md#gwen-0806) · [Gwen →](03-wednesday.md#gwen-1943) · [An extra turn →](03-wednesday.md#gwen-1943)</sub>
+<sub>[← Gwen, Mon 08:06](#gwen-0806) · [Gwen → Wed 19:43](03-wednesday.md#gwen-1943) | [5 of 7](../STORIES.md#an-extra-turn) · [An extra turn → Gwen, Wed 19:43](03-wednesday.md#gwen-1943)</sub>
 
 ## Nina 16:38
 
@@ -412,7 +412,7 @@ thick white
 the little tin of peaches in syrup  
 check we’ve got a tin opener
 
-<sub>[← Nina](01-monday.md#nina-1328) · [Nina →](02-tuesday.md#nina-0941)</sub>
+<sub>[← Nina, Mon 13:28](#nina-1328) · [Nina → Tue 09:41](02-tuesday.md#nina-0941)</sub>
 
 ## Kit 17:05
 
@@ -439,7 +439,7 @@ Teaspoon on the glass. Fill it up to the bottom of the tape.
 **Doors shutting**  
 Same noise. You can use a noise as many times as you like once you’ve got it.
 
-<sub>[Kit →](01-monday.md#kit-1834) · [Take two →](01-monday.md#kit-1834)</sub>
+<sub>[Kit → Mon 18:34](#kit-1834) | [2 of 10](../STORIES.md#take-two) · [Take two → Kit, Mon 18:34](#kit-1834)</sub>
 
 ## Kit 18:34
 
@@ -447,7 +447,7 @@ Same noise. You can use a noise as many times as you like once you’ve got it.
 
 Dad is ten past six tomorrow when you get here or when we start because I want to show you the bit where they all go down the outside and you have to watch it twice to see what the yellow one does.
 
-<sub>[← Kit](01-monday.md#kit-1705) · [Kit →](02-tuesday.md#kit-1817) · [Take two →](03-wednesday.md#ben-0806)</sub>
+<sub>[← Kit, Mon 17:05](#kit-1705) · [Kit → Tue 18:17](02-tuesday.md#kit-1817) | [3 of 10](../STORIES.md#take-two) · [Take two → Ben, Wed 08:06](03-wednesday.md#ben-0806)</sub>
 
 ## Ben 18:46
 
@@ -463,7 +463,7 @@ So I went back in
 
 Getting the trunks back on was a bad moment
 
-<sub>[← Ben](01-monday.md#ben-0826) · [Ben →](03-wednesday.md#ben-0806) · [Half past five →](01-monday.md#leon-1849)</sub>
+<sub>[← Ben, Mon 08:26](#ben-0826) · [Ben → Wed 08:06](03-wednesday.md#ben-0806) | [9 of 19](../STORIES.md#half-past-five) · [Half past five → Leon, Mon 18:49](#leon-1849)</sub>
 
 ## Leon 18:49
 
@@ -471,7 +471,7 @@ Getting the trunks back on was a bad moment
 
 You want two pairs mate I can’t keep doing all your thinking for you
 
-<sub>[← Leon](01-monday.md#leon-1140) · [Leon →](01-monday.md#leon-2335) · [Half past five →](01-monday.md#sal-1850)</sub>
+<sub>[← Leon, Mon 11:40](#leon-1140) · [Leon → Mon 23:35](#leon-2335) | [10 of 19](../STORIES.md#half-past-five) · [Half past five → Sal, Mon 18:50](#sal-1850)</sub>
 
 ## Sal 18:50
 
@@ -479,7 +479,7 @@ You want two pairs mate I can’t keep doing all your thinking for you
 
 Well Ben you’ll have to start taking a second pair. I realise this means going up a size in plastic bag.
 
-<sub>[← Sal](01-monday.md#sal-1329) · [Sal →](03-wednesday.md#sal-1412) · [Half past five →](03-wednesday.md#ruth-2238)</sub>
+<sub>[← Sal, Mon 13:29](#sal-1329) · [Sal → Wed 14:12](03-wednesday.md#sal-1412) | [11 of 19](../STORIES.md#half-past-five) · [Half past five → Ruth, Wed 22:38](03-wednesday.md#ruth-2238)</sub>
 
 ## Vic 19:25
 
@@ -499,7 +499,7 @@ You can if you take the flower in your teeth.
 
 By twelve I’d squeezed a good inch of the stalk flat. Cut it off above there and now it’s just the height for the little milk bottle.
 
-<sub>[← Vic](01-monday.md#vic-1203) · [Vic →](02-tuesday.md#vic-0812)</sub>
+<sub>[← Vic, Mon 12:03](#vic-1203) · [Vic → Tue 08:12](02-tuesday.md#vic-0812)</sub>
 
 ## Edie 21:00
 
@@ -509,7 +509,7 @@ Had a go at putting down in order all the addresses I’ve lived at.
 
 There’s one where I can get all the way downstairs with a leaking bin bag and out through two lots of doors and I still can’t tell you what street I’m on.
 
-<sub>[← Edie](01-monday.md#edie-1016) · [Edie →](02-tuesday.md#edie-1000) · [The good side →](03-wednesday.md#edie-2137)</sub>
+<sub>[← Edie, Mon 10:16](#edie-1016) · [Edie → Tue 10:00](02-tuesday.md#edie-1000) | [10 of 13](../STORIES.md#the-good-side) · [The good side → Edie, Wed 21:37](03-wednesday.md#edie-2137)</sub>
 
 ## Leon 23:35
 
@@ -536,7 +536,7 @@ Gave it a little bow and got some more.
 
 Finish there. Can get out on hands and knees at the back if Yusuf shifts the empties.
 
-<sub>[← Leon](01-monday.md#leon-1849) · [Leon →](02-tuesday.md#leon-0110) · [From the front row →](01-monday.md#vic-1203)</sub>
+<sub>[← Leon, Mon 18:49](#leon-1849) · [Leon → Tue 01:10](02-tuesday.md#leon-0110) | [4 of 10](../STORIES.md#from-the-front-row) · [From the front row → Vic, Mon 12:03](#vic-1203)</sub>
 
 ---
 

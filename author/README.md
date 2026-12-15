@@ -1,6 +1,6 @@
 # Author’s notes · Spoilers
 
-[Back to the book](../README.md) · [Eight rules](../RULES.md) · [Writing agents and graph queries](agents.md)
+[Back to the book](../README.md) · [Eight rules](../RULES.md) · [Writing agents and graph queries](agents.md) · [Check a reported skip](agents.md#check-a-reported-skip)
 
 [Read the Week 01 chronology](spoilers-week-01.md) for what happened in Noobia, including things nobody in the book describes. This material is public. Read the diaries first if you want to make your own connections.
 

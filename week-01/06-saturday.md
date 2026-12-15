@@ -8,7 +8,7 @@
 
 Yes I’ll run it round at dinner. Don’t pick it up by the seat unless you only want that bit
 
-<sub>[← Leon](05-friday.md#leon-2208) · [All diaries](../README.md#diaries) · [The last couple →](03-wednesday.md#june-1030)</sub>
+<sub>[← Leon, Fri 22:08](05-friday.md#leon-2208) · [All diaries](../README.md#diaries) | [1 of 11](../STORIES.md#the-last-couple) · [The last couple → June, Wed 10:30](03-wednesday.md#june-1030)</sub>
 
 ## Nina 10:36
 
@@ -18,7 +18,7 @@ Could you come for a look at four today? If it suits you you can start Monday. K
 
 One thing I left off the notice, the first load goes in downstairs at six and you’ll hear it spin.
 
-<sub>[← Nina](05-friday.md#nina-1802) · [Nina →](06-saturday.md#nina-1548) · [Three nights →](01-monday.md#nina-1230)</sub>
+<sub>[← Nina, Fri 18:02](05-friday.md#nina-1802) · [Nina → Sat 15:48](#nina-1548) | [1 of 10](../STORIES.md#three-nights) · [Three nights → Nina, Mon 12:30](01-monday.md#nina-1230)</sub>
 
 ## Sal 11:32
 
@@ -32,7 +32,7 @@ Fifty-eight.
 
 Mind you I was all the way over here by the bin before I thought to start it.
 
-<sub>[← Sal](05-friday.md#sal-1746) · [Sal →](07-sunday.md#sal-0929) · [The long way back →](07-sunday.md#sal-0929)</sub>
+<sub>[← Sal, Fri 17:46](05-friday.md#sal-1746) · [Sal → Sun 09:29](07-sunday.md#sal-0929) | [12 of 14](../STORIES.md#the-long-way-back) · [The long way back → Sal, Sun 09:29](07-sunday.md#sal-0929)</sub>
 
 ## Kit 15:32
 
@@ -42,7 +42,7 @@ Seven Fish
 
 Seven Fish with the floor at the end because you can hear us
 
-<sub>[← Kit](05-friday.md#kit-1510) · [Kit →](07-sunday.md#kit-1742) · [Take two →](01-monday.md#kit-1705)</sub>
+<sub>[← Kit, Fri 15:10](05-friday.md#kit-1510) · [Kit → Sun 17:42](07-sunday.md#kit-1742) | [1 of 10](../STORIES.md#take-two) · [Take two → Kit, Mon 17:05](01-monday.md#kit-1705)</sub>
 
 ## Nina 15:48
 
@@ -52,7 +52,7 @@ They had a dance on the landing. June asked her ever so nicely, both names and p
 
 It was my earring going back and forth against the paint on the door.
 
-<sub>[← Nina](06-saturday.md#nina-1036) · [Nina →](07-sunday.md#nina-0932) · [The last couple →](07-sunday.md#june-1004)</sub>
+<sub>[← Nina, Sat 10:36](#nina-1036) · [Nina → Sun 09:32](07-sunday.md#nina-0932) | [10 of 11](../STORIES.md#the-last-couple) · [The last couple → June, Sun 10:04](07-sunday.md#june-1004)</sub>
 
 ## Gwen 18:32
 
@@ -60,7 +60,7 @@ It was my earring going back and forth against the paint on the door.
 
 *Two little foil parcels marked GWEN 1 AM and GWEN OTHER 1 AM.*
 
-<sub>[← Gwen](03-wednesday.md#gwen-1943) · [Gwen →](07-sunday.md#gwen-0148-first) · [An extra turn →](07-sunday.md#gwen-0148-first)</sub>
+<sub>[← Gwen, Wed 19:43](03-wednesday.md#gwen-1943) · [Gwen → Sun 01:48 first](07-sunday.md#gwen-0148-first) | [1 of 7](../STORIES.md#an-extra-turn) · [An extra turn → Gwen, Sun 01:48 first](07-sunday.md#gwen-0148-first)</sub>
 
 ## June 22:02
 
@@ -72,7 +72,7 @@ Very nearly said Would you give us a minute Nina.
 
 I got out Dot Walsh may I have this dance please. Hadn’t intended to put the Walsh in.
 
-<sub>[← June](05-friday.md#june-2115) · [June →](07-sunday.md#june-1004) · [The last couple →](06-saturday.md#nina-1548)</sub>
+<sub>[← June, Fri 21:15](05-friday.md#june-2115) · [June → Sun 10:04](07-sunday.md#june-1004) | [9 of 11](../STORIES.md#the-last-couple) · [The last couple → Nina, Sat 15:48](#nina-1548)</sub>
 
 ---
 

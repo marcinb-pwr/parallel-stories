@@ -8,7 +8,9 @@
 
 Four friends still have keys to the flat above the laundrette. One of them still lives there.
 
-[Open on Monday](week-01/01-monday.md) or start halfway through [a story](#stories). Read down the page to stay in the day. Follow a name to stay with one person across the gaps. A story link can take you backwards.
+[Open on Monday](week-01/01-monday.md) and read down the page for every entry. Follow a name to stay in one [diary](#diaries). Follow a [story](#stories) to move between people, sometimes backwards in time.
+
+The arrows show who and when you’ll read next. The number beside a story marks your place. Select it to see [every stop in that story](STORIES.md).
 
 ## Days
 
