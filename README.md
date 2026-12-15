@@ -46,4 +46,4 @@ Start with [a day](#days), [a story](#stories) or [a diary](#diaries). Read down
 
 ---
 
-*After reading* · [Cast and character sketches](CHARACTERS.md) · [Author’s notes · spoilers](author/README.md)
+*After reading* · [Cast and character sketches](CHARACTERS.md) · [Author’s notes · spoilers](author/README.md) · [Writing agents · spoilers](author/agents.md)

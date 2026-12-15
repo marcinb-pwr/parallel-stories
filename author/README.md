@@ -1,6 +1,6 @@
 # Author’s notes · Spoilers
 
-[Eight rules for Parallel Stories](../RULES.md) · [Return to the book](../README.md)
+[Eight rules for Parallel Stories](../RULES.md) · [Writing agents and knowledge graph](agents.md) · [Return to the book](../README.md)
 
 [Open the week one chronology](spoilers-week-01.md) for what happened in Noobia, including events none of the twelve writers describe. It gives away the endings.
 

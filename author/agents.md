@@ -1,0 +1,85 @@
+# Writing with the Noobia agents
+
+*Author workspace · Contains week one spoilers*
+
+Fifteen [GitHub Copilot custom agents](https://docs.github.com/en/copilot/reference/custom-agents-configuration) live in `.github/agents/`. Select an agent by name in a client that supports repository agents. They run when invoked. There is no publishing job, timer or requirement to call every writer.
+
+## Try one exchange twice
+
+From the repository root, use Python 3.10 or later. The scripts use the standard library.
+
+```sh
+python3 author/story.py brief nina --at 2029-10-22T07:46+02:00
+python3 author/story.py brief ben  --at 2029-10-22T07:46+02:00
+```
+
+Open a fresh task for each writer. Give **nina** the first output and **ben** the second. Ask both the same question.
+
+> What, if anything, do you put in writing before breakfast? Return just what survives.
+
+Read the two replies together. Neither writer needs to see the other’s account. For another coding client, add `--prompt` to print the same agent’s instructions with the personal brief.
+
+Writers have the edit tool for new drafts when explicitly requested. They normally return text or an editorial `[silent]` marker. Keep proposals and silence markers out of the book. Tools and instructions limit accidental spoilers, but a public repository and inherited chat history cannot guarantee secrecy. Use separate tasks, with no shared transcript or attached author notes.
+
+## Who does what
+
+| Choose | Give them | Expect |
+| --- | --- | --- |
+| [world-events](../.github/agents/world-events.agent.md) | An author decision, a time window or new material to reconcile | Confirmed occurrences, personal observations and unresolved claims kept apart |
+| [story-graph](../.github/agents/story-graph.agent.md) | A change, entity ID or writer and cutoff | Updated relationships, a history or one limited brief |
+| One or more writers below | Each writer’s own brief and any of their earlier material you want carried forward | Whatever they would leave behind, in whatever medium fits |
+| [rules-reviewer](../.github/agents/rules-reviewer.agent.md) | Drafts, their proposed placement and reading paths | Independent findings against [all eight rules](../RULES.md), with evidence and the smallest useful fixes |
+
+| Writer | Writer | Writer |
+| --- | --- | --- |
+| [nina](../.github/agents/nina.agent.md) · Nina Baran | [ben](../.github/agents/ben.agent.md) · Ben Moss | [sal](../.github/agents/sal.agent.md) · Sal Haddad |
+| [leon](../.github/agents/leon.agent.md) · Leon Park | [ruth](../.github/agents/ruth.agent.md) · Ruth Moss | [kit](../.github/agents/kit.agent.md) · Kit Moss |
+| [june](../.github/agents/june.agent.md) · June Park | [bea](../.github/agents/bea.agent.md) · Bea Costa | [dev](../.github/agents/dev.agent.md) · Dev Shah |
+| [gwen](../.github/agents/gwen.agent.md) · Gwen Okafor | [vic](../.github/agents/vic.agent.md) · Vic Russo | [edie](../.github/agents/edie.agent.md) · Edie Lowe |
+
+For a new incident, let **world-events** collect the facts and **story-graph** reconcile any changes. Give the relevant writers separate briefs. If somebody drafts a message, the recipient learns nothing until delivery is established. Record delivery and refresh just that person’s brief. Have **rules-reviewer** read the pieces in more than one order before editing the reader’s edition. The editor decides which proposals become events and which words appear in the book.
+
+## Ask the graph
+
+```sh
+python3 author/story.py events sofa
+python3 author/story.py graph sofa --history
+python3 author/story.py graph flat-3b --at 2029-10-28T13:00+01:00
+python3 author/story.py graph ben --at 2029-10-22T20:00+02:00
+python3 author/story.py graph ben --at 2029-10-22T20:00+02:00 --as ruth
+```
+
+The last two queries give different answers. The world puts Ben in room 26. Ruth thinks he’s at 3B. After she sees the photograph, her view loses the lodging claim. It gains a new one when she speaks to Ben. A missing relationship means **unknown**. A personal view can be wrong or out of date.
+
+Leave out the entity ID to inspect all relationships. Add `--dot` for a Graphviz diagram. For example, with Graphviz installed, run `python3 author/story.py graph flat-3b --dot | dot -Tsvg -o flat.svg`. The graph is rebuilt from the records on every invocation.
+
+## Recording changes
+
+These are the four editable records. Keep one JSON object per line in each JSONL file. Use stable lowercase IDs with hyphens.
+
+- [nodes.json](world/nodes.json) gives each person, place and item one neutral display name. Supporting characters have identities even when they never write.
+- [events.jsonl](world/events.jsonl) records confirmed occurrences. Each has an `id`, `at`, `fact`, `source`, `involves` and `views`. Use a source in the author material or cast. The list of related entities grants nobody knowledge. Leave `views` empty for an unseen event.
+- [observations.jsonl](world/observations.jsonl) records who learnt, inferred or remembered something, with `id`, `at`, `source` and `views`. A view is a short second-person brief keyed by writer ID. This file may cite a diary. Its rows can update only personal graphs.
+- [changes.jsonl](world/changes.jsonl) records directed relationships. Each change names the evidence in `record`, one `view` (world or a writer), an `op` and the triple `from`, `rel`, `to`. Personal changes need that writer’s view on the source record. The cast baseline supplies the initial relationships.
+
+Here are two real changes supported by the same event.
+
+```jsonl
+{"record":"mon-hotel","view":"world","op":"set","from":"ben","rel":"staying-at","to":"room-26"}
+{"record":"mon-hotel","view":"ruth","op":"set","from":"ben","rel":"staying-at","to":"flat-3b"}
+```
+
+Use `set` for a single current value of `at`, `held-by`, `lives-at` or `staying-at`. Use `add` for other relationships and `remove` to end a specific edge. Keep earlier records when things change. Each view advances independently. Leave unknowns open, including which returned key Gwen received.
+
+Order events and observations by elapsed time. At equal timestamps, confirmed events come first, then observations, each in file order. Changes for one record replay in file order. The cutoff is inclusive. We use **+02:00** before Sunday’s clock change and **+01:00** afterwards as an editorial convention. The two local readings of 01:17 are one hour apart.
+
+For the pilot, `at` means **established by**. Consult the [chronology](spoilers-week-01.md) for intervals. Where a source gives only a day or month, we generally use its end. These cutoffs avoid giving someone early knowledge. They do not claim a precise minute of occurrence. Keep later discoveries in their own records.
+
+After changing a record, run both checks and compare the affected views. The checks verify structure and history. The reviewer still needs to judge whether a person could actually know what a brief says.
+
+```sh
+python3 author/story.py check
+python3 -B -m unittest discover -s author/tests
+```
+
+[Back to author notes](README.md)
