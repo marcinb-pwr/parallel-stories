@@ -1,5 +1,7 @@
 # Parallel Stories
 
+[Czytaj po polsku](pl/README.md)
+
 ## If the Light’s On Already
 
 *Week 01 · Noobia, West Eagolia · Magnolia B · 22–28 October 2029*

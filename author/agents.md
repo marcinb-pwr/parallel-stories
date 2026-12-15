@@ -2,7 +2,7 @@
 
 *Author workspace · Contains week one spoilers*
 
-Sixteen [GitHub Copilot custom agents](https://docs.github.com/en/copilot/reference/custom-agents-configuration) live in `.github/agents/`. Select an agent by name in a client that supports repository agents. They run when invoked. There is no publishing job, timer or requirement to call every writer.
+Seventeen [GitHub Copilot custom agents](https://docs.github.com/en/copilot/reference/custom-agents-configuration) live in `.github/agents/`. Select an agent by name in a client that supports repository agents. They run when invoked. There is no publishing job, timer or requirement to call every writer.
 
 ## Try one exchange twice
 
@@ -30,6 +30,7 @@ Writers have the edit tool for new drafts when explicitly requested. They normal
 | One or more writers below | Each writer’s own brief and any of their earlier material you want carried forward | Whatever they would leave behind, in whatever medium fits |
 | [rules-reviewer](../.github/agents/rules-reviewer.agent.md) | Drafts, their proposed placement and reading paths | Independent findings against [all eight rules](../RULES.md), with evidence and the smallest useful fixes |
 | [cross-references](../.github/agents/cross-references.agent.md) | A reported jump, a screenshot or a proposed change to the paths | Expected and actual stops, skipped entries and a trace of any deliberate jump |
+| [polish-writer](../.github/agents/polish-writer.agent.md) | The reviewed English revision and the scope to translate | A literary Polish edition with the same fragments and reading paths, plus editorial notes on important choices |
 
 | Writer | Writer | Writer |
 | --- | --- | --- |
@@ -39,6 +40,18 @@ Writers have the edit tool for new drafts when explicitly requested. They normal
 | [gwen](../.github/agents/gwen.agent.md) · Gwen Okafor | [vic](../.github/agents/vic.agent.md) · Vic Russo | [edie](../.github/agents/edie.agent.md) · Edie Lowe |
 
 For a new incident, let **world-events** collect the facts and **story-graph** reconcile any changes. Give the relevant writers separate briefs. If somebody drafts a message, the recipient learns nothing until delivery is established. Record delivery and refresh just that person’s brief. Have **rules-reviewer** read the pieces in more than one order before editing the reader’s edition. The editor decides which proposals become events and which words appear in the book.
+
+## Translate a reviewed edition
+
+Select **polish-writer** after editorial review. The [Polish book](../pl/README.md) follows the [reviewed English Week 01](https://github.com/marcinb-pwr/parallel-stories/commit/81d41fe466562a3cd4b9f43248a43e7cf525e897). For a later pass, give the writer the approved revision and the scope. With that revision checked out, you can use the following brief.
+
+> Przeczytaj cały zatwierdzony tydzień. Zaktualizuj polskie wydanie w `pl/` tam, gdzie zmienił się oryginał. Sprawdź każdy zmieniony fragment w jego dzienniku i we wszystkich historiach, do których należy. W odpowiedzi opisz krótko, gdzie i dlaczego warto było odejść od dosłowności.
+
+Judge a departure by what the reader can hear or deduce. Gwen’s awkward Scrabble tile becomes Ź because Polish Scrabble has no Q. Leon asks “Ile ścinamy?” in the language of a barber at work. Read the next line before judging his first one. Keep such notes here or in the editorial conversation.
+
+The prose, headings, day menus and starting links are edited by hand. Keep each fragment under its writer and time in `pl/tydzien-01/`. Use “po raz pierwszy” and “po raz drugi” for the repeated hour. Leave one `<sub></sub>` slot below each new entry. The Polish titles in [polish.py](polish.py) pair the two editions.
+
+Run `python3 -B author/polish.py --write` to refresh the Polish footers and [numbered paths](../pl/HISTORIE.md) from the English reading order. Then check both editions below. The checks can find a skipped fragment. Changes of meaning, voice or emphasis still need a reader.
 
 ## Check a reported skip
 
@@ -50,6 +63,7 @@ To check locally, run these from the root.
 
 ```sh
 python3 -B author/navigation.py
+python3 -B author/polish.py
 python3 -B author/story.py check
 python3 -B -m unittest discover -s author/tests
 ```

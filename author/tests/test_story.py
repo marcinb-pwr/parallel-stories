@@ -22,7 +22,7 @@ class StoryTests(unittest.TestCase):
         profiles = ROOT / ".github" / "agents"
         cast = (ROOT / "CHARACTERS.md").read_text(encoding="utf-8")
         writers = {name.lower() for name in re.findall(r"^### (\w+) ", cast, re.M)}
-        editors = {"rules-reviewer", "story-graph", "world-events", "cross-references"}
+        editors = {"rules-reviewer", "story-graph", "world-events", "cross-references", "polish-writer"}
         self.assertEqual(self.story.writers, writers)
         self.assertEqual({p.name for p in profiles.glob("*.agent.md")},
                          {name + ".agent.md" for name in writers | editors})
@@ -44,6 +44,8 @@ class StoryTests(unittest.TestCase):
                 self.assertEqual(set(tools), {"read", "search"})
             elif name == "cross-references":
                 self.assertEqual(set(tools), {"read", "search", "execute"})
+            elif name == "polish-writer":
+                self.assertEqual(set(tools), {"read", "search", "edit", "execute"})
 
     def test_whole_graph_and_every_writer(self):
         self.story.check()

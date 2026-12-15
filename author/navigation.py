@@ -95,7 +95,9 @@ def read_paths(index, entries):
     return routes
 
 
-def footers(entries, routes):
+def footers(entries, routes, *, diaries_link="[All diaries](../README.md#diaries)",
+            position_link="[{i} of {total}](../STORIES.md#{slug})",
+            end_link="[End of {title}](../README.md#stories)"):
     rows = defaultdict(list)
     diaries = defaultdict(list)
     for item in entries.values():
@@ -110,15 +112,15 @@ def footers(entries, routes):
                 following = diary[i + 1]
                 links.append(item.link(f"{name} → {following.when}", following))
             else:
-                links.append("[All diaries](../README.md#diaries)")
+                links.append(diaries_link)
             rows[item].append(" · ".join(links))
 
     for title, route in routes.items():
         slug = re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-")
         for i, item in enumerate(route, 1):
-            position = f"[{i} of {len(route)}](../STORIES.md#{slug})"
+            position = position_link.format(i=i, total=len(route), slug=slug)
             if i == len(route):
-                link = f"[End of {title}](../README.md#stories)"
+                link = end_link.format(title=title)
             else:
                 target = route[i]
                 link = item.link(f"{title} → {target.name}, {target.when}", target)
