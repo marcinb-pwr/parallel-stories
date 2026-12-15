@@ -1,203 +1,227 @@
-# Thursday, 25 October
+# Thursday · 25 October 2029
 
-*Bring your keys*　·　[All stories](../README.md)
+[← Wednesday](03-wednesday.md) · [Parallel Stories](../README.md) · [Friday →](05-friday.md)
 
-## Kit Moss
+## Dev 06:32
 
-*Folded bit, urgent*
+*Shift log · early 6*
 
-Have remembered the moth needs AIR.
+06.14 Bell St. Off 06.18. Four down.
 
-Tried putting a glass upside down in the bath. You can push it right down to the plughole and inside it it's still dry. Tried putting a piece of toilet paper inside the glass as proof and did it again for Mum and did it again for Mum without the toilet paper because she said she believed me.
+White mac said yes the lady could come up. Daughter Isa, bakery whites, flour all up one side of her. Had my bit of ticket roll stapled to a shopping list. Still quite legible.
 
-We need a glass small enough for a fish to carry.
+Wanted a word out of her mum’s hearing so I went down on the step.
 
-<sub>[Kit · Friday →](05-friday.md#kit-moss)　·　[The Hotel with Stairs →](#ruth-moss)</sub>
+“You held it for her, didn’t you?”
 
-## Ruth Moss
+I said yes. We got quite a way on at cross purposes here. She meant the belt on the back of the mac.
 
-*Draft to Mags · RE what to bring*
+She’s seen her mum come out backwards even with the floor down. Mum says on the strength of what I’ve written she can go to work on her own. Back doing mornings taking blood up at the General.
 
-Thanks for offering, love, but I'd like it if you didn't say anything to Ben just yet. The other morning I stood in the hall with my hand through the strap of the big green holdall. I'd gone in there for a pair of shoes.
+I got back in the seat and showed Isa how far I could reach. Had to do it twice as the first time I’d left the belt off.
 
-The deputy job's up again at work. They've taken the bit about Sunday mornings out of the ad. I've worked there fourteen years and I know who opens up on a Sunday when the alarm goes off and a bird's flown into the bakery.
+Mum had a contribution to make.
 
-*Sent instead*
+“Ask her what time she had me down here for a quarter past six bus.”
 
-> Could you bring the little clear cap off your perfume? The one like a bell. It's for a rescue at sea.
+Ten to.
 
-<sub>[Ruth · Friday →](05-friday.md#ruth-moss)　·　[A Week Apart →](#leon-park)　·　[The Hotel with Stairs →](05-friday.md#ben-moss)</sub>
+“And where did I sit?”
 
-## Dev Shah
+Took the bread again. She came up left hand on the rail, right hand gathering up the front of the mac. Isa travelled as well. Two singles.
 
-**09:02 · relief room**
+06.32 General. Two down. Had to call one of them back for the bread.
 
-Sixth and final refusal, from a man whose Christmas morning I've covered twice.
+<sub>[← Dev](03-wednesday.md#dev-2008) · [Dev →](05-friday.md#dev-1244) · [Two singles →](05-friday.md#dev-1244)</sub>
 
-**12:40 · phone, from Jan**
+## Nina 08:04
 
-“Find out if somebody else can put them in for you.”
+*To Sal*
 
-Sent the club an email. Took a photo of Number Two with his mouth open and sent it to Jan. Got a thumb back.
+You know that walk you do when you’ve got two very full cups of tea
 
-<sub>[Dev · Friday →](05-friday.md#dev-shah)　·　[The Night Bus →](#gwen-okafor)</sub>
+That’s how you came all the way back up the street with your hands empty
 
-## Vic Russo
+<sub>[← Nina](03-wednesday.md#nina-1816) · [Nina →](05-friday.md#nina-1746) · [The long way back →](04-thursday.md#sal-0806)</sub>
 
-*No singing.*
+## Sal 08:06
 
-Wrote down exactly how the conversation went while I was still sitting on the stairs.
+*Voice memo · van*
 
-“Fran, I was thinking of doing a song in December.”
+I’d quite like to know at what point in the proceedings I got a teaspoon up my sleeve.
 
-“Dad.”
+Because I ate my breakfast in my shirtsleeves. I can see my coat on the back of the chair, I can see the lining where it’s gone pink under the arms.
 
-“It's only about a minute. You know the one.”
+Anyway we’d got as far as the paper shop before I’d worked up the nerve to offer Nina my hand and when I did, out it slid, beautifully, handle first, into my palm.
 
-“Yes, I know the one.”
+Would you care to try the other sleeve for a fork.
 
-Then a lot about the caterer changing the price of the hot drinks. I let her go on.
+I actually got that out at the time.
 
-Just before she hung up she said, “Will you do something for me, will you try and remember what I wore to my graduation?”
+*[A long intake of breath through the teeth.]*
 
-I know what I wore. I had to rent it. I was doing the summer ball for the college that night.
+I asked her to wait there a minute and ran back with it.
 
-<sub>[Vic · Friday →](05-friday.md#vic-russo)　·　[Two Little Windows →](05-friday.md#vic-russo)</sub>
+And coming out of the café I had the whole length of the block to look at her in.
 
-## Bea Costa
+Usually the door opens and there she is about six inches from my nose and I’m already saying something.
 
-*Ticket 642 · pencil*
+I walked back ever so slowly. Even stopped to let a car out that was getting perfectly comfortable in a parking space.
 
-1. Page 7. The mum borrows the trainers to take the bins out.
-2. Same mum at the end of the road, still running. In the distance the girls are hanging out of the window shouting **THAT'S OUR GOOD SHOES**.
-3. Double-width close-up of her face. Happiest anyone has ever been in a drawing by me.
-4. My phone on the ironing board, ringing. **JUNE FROM SOFA**.
+<sub>[← Sal](03-wednesday.md#sal-1412) · [Sal →](04-thursday.md#sal-0811) · [The long way back →](04-thursday.md#sal-0811)</sub>
 
-*Note* — She said yes to the extra chair. Asked if there'd be a float. Brief panic thinking of carnivals.
+## Sal 08:11
 
-<sub>[Bea · Friday →](05-friday.md#bea-costa)　·　[Table 14 →](#june-park)</sub>
+*To Nina*
 
-## June Park
+That was about as slow as I could go and still be coming towards you
 
-*25 October · 2025*  
-Dot says if I go on leading she'll have to buy herself a man's suit.
+<sub>[← Sal](04-thursday.md#sal-0806) · [Sal →](04-thursday.md#sal-2218) · [The long way back →](01-monday.md#sal-1306)</sub>
 
-*2029*  
-Got it out of Dot. We sat on Leon's blue chairs for the cup haircuts in June. She'd gone to fetch us cold drinks. I went over to see what the man with the clipboard was doing and he very kindly asked if I'd like to sit down.
+## Ruth 08:12
 
-I told him I'd just been sitting down.
+*To Mags*
 
-Apparently he wrote that down.
+Have you got an ordinary pillow going spare? I can bring one if you’ve still got those two that remember the shape of your head.
 
-Have agreed to do an hour on the till at the book fair. Told the girl she can let go of my hand this time. She said, “You first.”
+<sub>[← Ruth](03-wednesday.md#ruth-2238) · [Ruth →](05-friday.md#ruth-0917) · [Half past five →](04-thursday.md#ben-1652)</sub>
 
-<sub>[June · Friday →](05-friday.md#june-park)　·　[Waiting Since March →](#edie-lowe)　·　[Table 14 →](05-friday.md#leon-park)</sub>
+## Edie 09:45
 
-## Edie Lowe
+*Picture library · back of an order slip*
 
-*Right · SIX CHAIRS, TWO HOURS, FOUR MONTHS*
+Bell Street, end of ’87. Market in full swing on the evens. You can see the kerb under the trestles if you follow it along from the bottom right. Odds have got their awnings out. Both pavements present and correct.
 
-Photo supplied by Callum Lowe, aged eleven, fee one large portion of chips. Six blue chairs, each occupied by a boy wearing a black cape with a white strip of tissue round his neck. Behind them the council inspector measuring the pavement.
+One print for me at staff rate, please. Whole width including the bit of somebody’s thumb.
 
-Took him ages to produce it. He was trying to work out whether you could see up his friend's shorts in the reflection in the window.
+*10:10 · Pad*
 
-I let him sit in my chair at work and choose the crop himself.
+Via library
 
-*Pasted underneath, message from Patrick* — Happy now?
+> My front door. She had a hand on my shoulder all the way. I never saw a thing of her till the baker’s and of course she’d had the whole street to decide.
 
-<sub>[Edie · Friday →](05-friday.md#edie-lowe)　·　[Waiting Since March →](05-friday.md#edie-lowe)　·　[First Refusal →](#leon-park)</sub>
+I asked which end of the street and got told which end of the walk.
 
-## Gwen Okafor
+<sub>[← Edie](03-wednesday.md#edie-2137) · [Edie →](07-sunday.md#edie-1220) · [The good side →](01-monday.md#edie-2100)</sub>
 
-*IMG 4824 · Lentil soup in the good bowl*
+## Bea 13:15
 
-Brought the folding table home on the bus. A woman got on with a birthday cake and we put the table up between our knees for the length of the ring road. The cake had a whole tennis court on it, right down to the net.
+*In an envelope marked PAT — BREAKFASTS*
 
-Dad, you asked how you know when a soup is ready. When you can stand the spoon up in it is what you taught me. We had some awful soup.
+I very nearly said me. Only sooner or later I’d have to turn her round and then everybody could see exactly how pretty I think I am.
 
-Nobody's said anything about the oranges since.
+She’s called Fran. She introduced the two with the trainers.
 
-<sub>[Gwen · Friday →](05-friday.md#gwen-okafor)　·　[Double Eight →](#sal-haddad)　·　[The Night Bus →](05-friday.md#gwen-okafor)</sub>
+*Four laundry tickets still joined up*
 
-## Sal Haddad
+**1**
 
-*18:24 · Bell Street*
+All three walking away down Bell Street, arms linked. Fran in the middle. Where you had the rim of the basket there’s the big rolled-up cuff of a school jumper.
 
-I'm sitting out here eating the heel off the loaf like an idiot.
+Late afternoon. Six shadows between them. I’m already sorry I started the shadows.
 
-Yeah, all right, last week I did offer to go. This week I went in with the bread actually in my hand.
+**2**
 
-She said, “Oh good, you're early. Can you do something for me?”
+“Fran, can I go in the middle a minute?”
 
-I said, “For once could you get your own bloody shopping?”
+“Course.”
 
-She wanted me to do up the little chain on her necklace.
+**3**
 
-*18:31*
+A considerable difficulty with a bag of little oranges. For a second all three of them have hold of it.
 
-Right. Back up.
+**4**
 
-<sub>[Sal · Friday →](05-friday.md#sal-haddad)　·　[Double Eight →](#nina-baran)</sub>
+*Blank except for a pencil line carrying the kerb across from 3.*
 
-## Leon Park
+Pat will you do this one? I want you to be able to tell she’s going to be on the end now for the rest of school.
 
-*Thursday tea. Get the exact words down.*
+You can go onto another ticket if you like.
 
-Property man on telly said there was scope to open up the living space. We were eating spaghetti off a pasting table with our coats on a heap where the sofa used to be.
+<sub>[← Bea](03-wednesday.md#bea-1235) · [Bea →](07-sunday.md#bea-1540) · [The good side →](03-wednesday.md#edie-1110)</sub>
 
-Nina told us she was letting the room. Held out a saucer for the keys. I put mine in first because I could see Ben doing that thing with his tongue in the side of his cheek.
+## Kit 14:15
 
-Then Nina said, “By the way, how did you get it in at yours?”
+*School journal*
 
-Ben said, “Nina, when I asked if I could have your sofa I meant with the house still round it.”
+I’ve done eleven pictures all over again.
 
-I laughed so hard a bit of spaghetti came down my nose. Sal got the giggles off me. Ben had his head in his arms and the table was shaking.
+The new one is out of the hole punch. You have to turn it upside down and take the little bath off the bottom. I got a blue one and about a hundred white ones all over my legs.
 
-It went on a long time before I realised it was just me and Sal.
+I’ve got it so you hear the pop a little bit after. I did that by accident. It’s like it’s gone all the way down inside him.
 
-<sub>[Leon · Friday →](05-friday.md#leon-park)　·　[A Week Apart →](#ben-moss)　·　[First Refusal →](#ben-moss)</sub>
+<sub>[← Kit](03-wednesday.md#kit-1630) · [Kit →](05-friday.md#kit-0855) · [Take two →](05-friday.md#kit-0855)</sub>
 
-## Ben Moss
+## Vic 16:00
 
-*Bell Street after dark. From the kitchen window, one lit square of a pigeon loft.*
+*Delivery book*
 
-I got as far as “I thought you'd be here too” and Nina said “In your house?” and the rest came out in bits.
+| Time | Address |
+| --- | --- |
+| 4.00 | |
+| 4.30 | Fran |
+| 5.00 | Fran |
+| 5.30 | Fran |
+| 6.00 | Fran |
+| 6.30 | Fran |
+| 7.00 | Fran |
 
-She sat with her hand on the back of my neck underneath my collar. Her fingers were quite cold. Every few seconds she took two short sharp breaths through her nose.
+<sub>[← Vic](03-wednesday.md#vic-1903) · [Vic →](04-thursday.md#vic-2115) · [From the front row →](04-thursday.md#vic-2115)</sub>
 
-Out in the kitchen a little later Leon offered me his spare bed till Sunday and asked if he could have the story.
+## Ben 16:52
 
-I said yes to the bed.
+*To Leon and Sal*
 
-I've forgotten to ask if I ought to bring a towel.
+Going to give tonight a miss. I’ve got Kit and I’m quite pleased to be back in my kitchen.
 
-<sub>[Ben · Friday →](05-friday.md#ben-moss)　·　[A Week Apart →](#nina-baran)　·　[First Refusal →](05-friday.md#leon-park)</sub>
+<sub>[← Ben](03-wednesday.md#ben-0806) · [Ben →](05-friday.md#ben-1735) · [Half past five →](05-friday.md#ben-1735) · [Three nights →](05-friday.md#leon-2208)</sub>
 
-## Nina Baran
+## Vic 21:15
 
-**Thursday, four people**
+*Singing practice diary*
 
-Pasta and tomatoes 5.20  
-Wine 13  
-Bread — Sal  
-Keys returned 3
+Upstairs at the Anchor, six till seven.
 
-Olek's posting his tomorrow.
+Had the van keys straight out of my pocket when I heard about the row at Fran’s work. I wonder where I thought I was going.
 
-Washed my face. Took the bathmat outside and gave it a good shake over the rail. Went back in and washed my face again.
+Asked her did she fancy a walk first. We went eight minutes by my watch and turned round and came back.
 
-All week I've been going about thinking how beautifully he understood what I needed.
+You could hear Moira out on the landing singing along with the little wireless. Funny to hear her go right on singing past the place where she generally points at me.
 
-**23:11** · Sal came back. A little scrape at the lock, then three very polite knocks.
+She’d drawn us a lovely big box on the boards in white chalk.
 
-She asked if I'd go out with her on Saturday.
+About quarter to seven I asked could I try the lady’s part. You go back on your right foot to start so there’s my bass drum for the first bar at least.
 
-I said I go out with her all the time.
+I could feel by the flat of Fran’s hand on my back which way she was going to go. Just a little bit ahead of when she actually went.
 
-She said, “Nina. See if you can get this one.”
+Kept beating her to it.
 
-<sub>[Nina · Friday →](05-friday.md#nina-baran)　·　[A Week Apart →](05-friday.md#ruth-moss)　·　[Double Eight →](05-friday.md#nina-baran)</sub>
+<sub>[← Vic](04-thursday.md#vic-1600) · [Vic →](07-sunday.md#vic-1108) · [From the front row →](07-sunday.md#vic-1108)</sub>
+
+## Sal 22:18
+
+*To Nina*
+
+I could easily have put a bag down tonight and used my key
+
+I wanted to see what you’d done with your hair
+
+In fairness to Leon I’ve seldom seen him look lovelier
+
+<sub>[← Sal](04-thursday.md#sal-0811) · [Sal →](05-friday.md#sal-1746) · [The long way back →](05-friday.md#sal-1746)</sub>
+
+## Leon 23:01
+
+*Joke book*
+
+Let Sal into Nina’s. Between us we’ve got two keys and neither of us lives there.
+
+My old chest of drawers is in the little room. Pulled the bottom drawer out three inches to put my foot up on the edge and do my shoe up.
+
+Had to undo it first.
+
+<sub>[← Leon](02-tuesday.md#leon-0110) · [Leon →](05-friday.md#leon-2208) · [Three nights →](04-thursday.md#ben-1652)</sub>
 
 ---
 
-[← Wednesday](03-wednesday.md)　·　[All stories](../README.md)　·　[Friday →](05-friday.md)
+[← Wednesday](03-wednesday.md) · [Parallel Stories](../README.md) · [Friday →](05-friday.md)

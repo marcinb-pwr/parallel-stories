@@ -1,19 +1,26 @@
 # Author’s notes · Spoilers
 
-[Eight rules for Parallel Stories](../RULES.md) · [Writing agents and knowledge graph](agents.md) · [Return to the book](../README.md)
+[Back to the book](../README.md) · [Eight rules](../RULES.md) · [Writing agents and graph queries](agents.md)
 
-[Open the week one chronology](spoilers-week-01.md) for what happened in Noobia, including events none of the twelve writers describe. It gives away the endings.
+[Read the Week 01 chronology](spoilers-week-01.md) for what happened in Noobia, including things nobody in the book describes. This material is public. Read the diaries first if you want to make your own connections.
 
-## Before writing a page
+## How this week was written
 
-What was already happening when we arrived? Who was there, who heard about it later and who still has no idea? Why would someone put this into words now, in this form, for this reader? Which version, if any, reaches them?
+The [pilot on the version-zero branch](https://github.com/marcinb-pwr/parallel-stories/tree/version-zero) gave everyone one entry a day. We kept the people, their relationships and the eight records established before Monday. The week that followed in that edition belongs to a different draft. The two versions diverge on the morning of 22 October.
 
-Keep the time of the event, the time of writing and the time of discovery distinct when the difference matters. Someone can answer a message days before we read the question.
+Twelve writers began with separate briefs. A writer could do something, send something, leave a draft or go quiet. The editor decided which proposed actions happened and passed on what reached the next person. Some of the smallest choices produced a second scene. A room offered for one night acquired a price. Someone multiplied it by fifty-two.
 
-## What the pilot taught us
+The author record grew alongside the writing. It includes decisions about lives outside the twelve diaries. The published graph also contains later editorial observations about the finished writing. It can reconstruct a person’s recorded understanding at a given time. It cannot reproduce a drafting session word for word.
 
-The first draft gives all twelve writers one slot a day for seven days. That makes a neat calendar and breaks rule 5. It also ties each person to a single format. A writer might keep a meticulous log at work, fire off thirty texts at lunch and leave a private journal unopened for a year.
+## What to preserve
 
-Rules 2 and 5 work together. Somebody can be absent from their own diary and all over somebody else’s.
+- An event can go unwitnessed. A writer may remember a childhood incident whose only evidence is the memory. Keep the two kinds of record separate.
+- A heading dates the opening of a fragment. A thread or a shift log can run past the heading on the next fragment. Place a reply at the moment it reached the recipient when that matters.
+- The first and second 01:17 on Sunday are an hour apart. Use the offsets in the records when comparing times.
+- A route is an editorial choice made after the writing. Check the names and stories in more than one order. Leave some connections for the reader.
 
-When revisiting the pilot, link each writer’s next surviving piece of writing, whether it comes seconds or months later. Read a few exchanges in reverse. Check what each order lets us discover. Leave room for connections readers can make on their own.
+## Before the next week
+
+Keep the previous state intact when adding a change. Check whose view changed and when. If a reader sees the last line of a private draft, who in Noobia could have seen it too?
+
+[Confirmed events](world/events.jsonl) · [Personal observations](world/observations.jsonl) · [People, places and items](world/nodes.json) · [Relationship history](world/changes.jsonl)

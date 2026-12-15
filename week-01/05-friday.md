@@ -1,186 +1,153 @@
-# Friday, 26 October
+# Friday · 26 October 2029
 
-*Eleven seconds*　·　[All stories](../README.md)
+[← Thursday](04-thursday.md) · [Parallel Stories](../README.md) · [Saturday →](06-saturday.md)
 
-## Nina Baran
+## Kit 08:55
 
-**07:20** · Accepted Gwen. Move in Sunday. Deposit to follow when she's been paid.
+*Pencil on the cover of the journal*
 
-**07:22** · Accepted Sal.
+Miss Flynn could you stop at Wednesday till I’ve shown you my film please.
 
-**08:03** · Made an upper left incisor in entirely the wrong colour. My fault. Remake on my time.
+<sub>[← Kit](04-thursday.md#kit-1415) · [Kit →](05-friday.md#kit-1510) · [Take two →](05-friday.md#kit-1510)</sub>
 
-<sub>[Nina · Saturday →](06-saturday.md#nina-baran)　·　[Double Eight →](#sal-haddad)</sub>
+## Ruth 09:17
 
-## Sal Haddad
+*To Edie*
 
-*Outside a house with a stuffed fox in the porch*
+Was it you got my cozzie out of the spinner and hung it up for me? Thank you if it was x
 
-I've been down on my knees in front of this dishwasher for half an hour with my phone propped up inside it so I can read it again when I want.
+*09:21*
 
-> Yes. Seven? Just us. I know.
+Would you have known which was my peg if somebody’d asked you?
 
-It's the *I know*.
+<sub>[← Ruth](04-thursday.md#ruth-0812) · [Ruth →](07-sunday.md#ruth-1648)</sub>
 
-Right. The little door on the powder thing. That's what I came for.
+## Dev 12:44
 
-<sub>[Sal · Saturday →](06-saturday.md#sal-haddad)　·　[Double Eight →](06-saturday.md#nina-baran)</sub>
+*Depot copy · stop defect slip*
 
-## Ben Moss
+Bell Street outside 22, towards General. Seat removed. Please advise if going back in as I’ve had an enquiry.
 
-*Walk to school with Kit. Nine starlings bathing in the wheel rut at the end of the lane.*
+Date first noticed — don’t know
 
-She wanted the sound of a building filling with water. We walked slowly past the drains. She made me get on the ground at one of them so she could sit on my back to keep her coat clean while she held the phone down the hole.
+*Shift log*
 
-On the way up a pair of small polished shoes materialised just in front of my nose.
+12.45–13.10 own time looking through old books for date of above.
 
-“Morning, Mr Moss.”
+Last mention I can find is *Bell St. Someone’s put the cushion back.*
 
-“Morning, Polly.”
+<sub>[← Dev](04-thursday.md#dev-0632) · [Dev →](07-sunday.md#dev-0117-first) · [Two singles →](03-wednesday.md#dev-0655)</sub>
 
-“Are you coming in today?”
+## Kit 15:10
 
-<sub>[Ben · Saturday →](06-saturday.md#ben-moss)　·　[The Hotel with Stairs →](#kit-moss)</sub>
+*Inside the back cover of the school journal*
 
-## Kit Moss
+Miss Flynn said watch her while it’s on so I watched the lady she got in to see it.
 
-*For school*
+It’s quite hard because just when it gets to the bit you want to see if they see you want to see it too.
 
-Today Mrs Flynn taught us a song in parts. Our part was the sea and we were meant to rub the palms of our hands together. It sounds much better if half the people have mittens on.
+<sub>[← Kit](05-friday.md#kit-0855) · [Kit →](06-saturday.md#kit-1532) · [Take two →](07-sunday.md#kit-1742)</sub>
 
-*Folded bit*
+## Ben 17:35
 
-Used the drain for water coming up the stairs and Class 4 for water in the rooms. I got them to do it all round me. When you listen with the big headphones it's like your head's in the hotel.
+*Bird notebook*
 
-Mum's six minutes late for taking the table back. I have decided if she doesn't claim it by six I get another day.
+Starling singing on the chimney pot opposite. A long high whistle on a level note. Several clicks, then a lovely oily bubbling sound. Long feathers at the throat standing out in a little beard.
 
-*Six oh one*
+I came upstairs for a clean tea towel. I’ve been up here the best part of half an hour.
+
+<sub>[← Ben](04-thursday.md#ben-1652) · [Ben →](05-friday.md#ben-2217) · [Half past five →](07-sunday.md#ruth-1648)</sub>
+
+## Nina 17:46
+
+*To Sal*
+
+Can I take you out on Sunday? I had my hand halfway out of my pocket yesterday to take yours when the spoon came out.
+
+<sub>[← Nina](04-thursday.md#nina-0804) · [Nina →](05-friday.md#nina-1802) · [The long way back →](04-thursday.md#nina-0804)</sub>
+
+## Sal 17:46
+
+*To Nina*
 
 YES
 
-<sub>[Kit · Saturday →](06-saturday.md#kit-moss)　·　[The Hotel with Stairs →](#ruth-moss)</sub>
+oh
 
-## Ruth Moss
+I’ve just got to the second bit
 
-*Draft to Mags · RE perfume lid*
+*17:47*
 
-I was standing outside my own kitchen watching the time change on the microwave through the crack in the door. She'd made a little sign saying when my rights expired.
+Nina
 
-I want to take Ben somewhere with two exits and no one we know.
+we could have held hands all the way up Bell
 
-I put in for deputy. Five minutes filling in the form, three quarters of an hour hunting about the office for a photo of me looking responsible. In the end I stood in front of the freezer doors and did one specially. It says **GARDEN PEAS** just over my left shoulder.
+we’d have had the lights as well
 
-*Sent instead*
+*17:48*
 
-> Could you take over from Ben after the film? Till eight?
+you can be standing there a good minute and a half if the bus gets a turn
 
-<sub>[Ruth · Saturday →](06-saturday.md#ruth-moss)　·　[A Week Apart →](06-saturday.md#ben-moss)　·　[The Hotel with Stairs →](06-saturday.md#kit-moss)</sub>
+I want my minute and a half
 
-## Leon Park
+*17:50*
 
-*Haircuts for the cup replay. Under twelves, nine heads in fifty minutes, new record.*
+Sunday I’m yours all day. What time do you want me ready
 
-Callum Lowe wants to know why I got thirty for my photo and he got chips.
+*17:51*
 
-Said it was to do with my years of training and the quality of my equipment. He told me what model phone I've got and how much you can get it for now.
+I’ve put a big dirty thumbprint on the bit about your hand and when I went to wipe it off I rang my dad
 
-Paid Bea thirty in advance, receipt on a bit of card with a picture of a trainer on it. Asked her to do a sign with a boy in a cape saying **I HAVE BEEN HERE BEFORE AND I KNOW WHAT A SHORT BACK AND SIDES IS**.
+*17:54*
 
-She said that was far too many words.
+He’s well
 
-At home I heard Ben on the phone to Ruth telling her about the spaghetti coming out of my nose. Had to sit on my hands. He does it all wrong.
+<sub>[← Sal](04-thursday.md#sal-2218) · [Sal →](06-saturday.md#sal-1132) · [The long way back →](05-friday.md#nina-1802)</sub>
 
-<sub>[Leon · Saturday →](06-saturday.md#leon-park)　·　[Table 14 →](#bea-costa)　·　[First Refusal →](#edie-lowe)</sub>
+## Nina 18:02
 
-## Bea Costa
+*To Sal*
 
-*Ticket 658 · both sides*
+Twenty to ten. Come up and knock. I’ll see to it you get the right girl this time.
 
-1. Mum at the counter. Page 7 open. My stomach in the spin dryer behind her.
-2. Mum putting a finger on the running woman's knee. “Bend that one a bit more.”
-3. Mum showing me. One slipper comes off and hits the coin machine. **KLANG**.
-4. Mum limping back. “You don't get up much speed till the second corner.”
+<sub>[← Nina](05-friday.md#nina-1746) · [Nina →](06-saturday.md#nina-1036) · [The long way back →](06-saturday.md#sal-1132)</sub>
 
-*In the margin* — Printed thirty copies with the new knee. Mum wants the original for Christmas.
+## June 21:15
 
-<sub>[Bea · Saturday →](06-saturday.md#bea-costa)　·　[Table 14 →](06-saturday.md#june-park)</sub>
+*Five-year diary*
 
-## Edie Lowe
+At beginners you move one along to the right every time the music stops. You could dance with the whole of Noobia without having to ask.
 
-*Right · CITY TO RETURN BELL STREET BENCH IN NOVEMBER*
+<sub>[← June](03-wednesday.md#june-1030) · [June →](06-saturday.md#june-2202) · [The last couple →](06-saturday.md#june-2202)</sub>
 
-Patrick has specified neither a date nor, as one of our readers has pointed out, a year.
+## Leon 22:08
 
-On the bus home I saw a row of open palms pass the window. It took me the length of a red light to place them. Kids in the street doing the trick where you make a fist with one hand and hide the thumb with the other.
+*To Ben*
 
-Callum's taken to paying attention to the paper now. This evening he asked who wrote **CITY TO RETURN**.
+Can I come round yours Tuesday after I shut? Fine by me if you’ve got Kit. I’ll have had my tea
 
-I said I did.
+*22:16*
 
-“He said he'll try, Mum. It's in the bit underneath.”
+I miss watching a film with you standing in the doorway for the last hour of it saying you’re off to bed
 
-Have changed the headline online. The cutting stays as it is.
+*22:17*
 
-<sub>[Edie · Saturday →](06-saturday.md#edie-lowe)　·　[Waiting Since March →](#june-park)　·　[First Refusal →](06-saturday.md#edie-lowe)</sub>
+Quite happy to take a turn standing up
 
-## Gwen Okafor
+<sub>[← Leon](04-thursday.md#leon-2301) · [Leon →](06-saturday.md#leon-0914) · [Three nights →](05-friday.md#ben-2217)</sub>
 
-*IMG 4830 · Chips in the bath*
+## Ben 22:17
 
-Got the room. Told Dad while he was doing a seven-letter word so he didn't hear and I had the fun of telling him twice.
+*To Leon*
 
-At work a porter called Len asked to borrow my dressing gown for the second half of Saturday night. I told him I'd thought it was for me. He said, very seriously, “Do you want the speaking part?”
+Yes please. How late is it when you shut these days?
 
-Obviously I want the speaking part.
+*22:19*
 
-Picked up a blue one from the charity shop for four. It has a little brass key to a locker at the swimming baths in the pocket.
+You can have your tea here if it gets you here any earlier
 
-<sub>[Gwen · Saturday →](06-saturday.md#gwen-okafor)　·　[The Night Bus →](#dev-shah)</sub>
-
-## Dev Shah
-
-**16:17 · depot**
-
-Club will accept a substitute. Jan says ask Martin.
-
-Went round there. Martin was up a ladder painting the gutter. Halfway through my apology he came down and got the swatch book out of the caravan. Halfway through the swatch book I found a piece with little orange fish, beautifully done, each fish taking the tail of the next one in its mouth.
-
-“Would those have been better?” he said.
-
-I said yes.
-
-He tore off a length for the bottom of the show tank. Regrettably the base must be white.
-
-<sub>[Dev · Saturday →](06-saturday.md#dev-shah)　·　[The Night Bus →](06-saturday.md#dev-shah)</sub>
-
-## June Park
-
-*26 October · 2028*  
-Practised the turn in the hall. Left slipper, right slipper, kitchen lino. Good.
-
-*2029*  
-A very small man called Emil asked me if I'd ever done it before. I said, “Well, you know, years ago at school.”
-
-He said, “Then I don't suppose you remember this,” and sent me off under his arm and fetched me back the other way so neatly that I burst out laughing.
-
-Had a good look at him on the way round the second time. He's been having lessons too.
-
-<sub>[June · Saturday →](06-saturday.md#june-park)　·　[Waiting Since March →](06-saturday.md#ben-moss)</sub>
-
-## Vic Russo
-
-*Four in, six out. Looked through the pictures.*
-
-Fran wore a pale green dress to her graduation with little white buttons all the way up one sleeve. The other sleeve is out of shot. She's standing beside her mother and they're both laughing at something over the photographer's shoulder.
-
-I sat here a good hour trying to make that something me.
-
-Fran's coming to help with the frames tomorrow. She's promised me a dance.
-
-Took the jacket off the chair. Sat in it.
-
-<sub>[Vic · Saturday →](06-saturday.md#vic-russo)　·　[Two Little Windows →](06-saturday.md#vic-russo)</sub>
+<sub>[← Ben](05-friday.md#ben-1735) · [Ben →](07-sunday.md#ben-2010) · [End of Three nights](../README.md#stories)</sub>
 
 ---
 
-[← Thursday](04-thursday.md)　·　[All stories](../README.md)　·　[Saturday →](06-saturday.md)
+[← Thursday](04-thursday.md) · [Parallel Stories](../README.md) · [Saturday →](06-saturday.md)

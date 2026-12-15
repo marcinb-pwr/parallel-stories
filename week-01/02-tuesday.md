@@ -1,179 +1,145 @@
-# Tuesday, 23 October
+# Tuesday · 23 October 2029
 
-*Terms of use*　·　[All stories](../README.md)
+[← Monday](01-monday.md) · [Parallel Stories](../README.md) · [Wednesday →](03-wednesday.md)
 
-## Ben Moss
+## Leon 01:10
 
-*06:10. Station Hotel, room 26. Feral pigeon, 1.*
+*Same page, in blue*
 
-Purple sheen at the neck. Each time I moved the net curtain she put her head round the corner to see where I'd gone.
+There’s a little brown spot under the point of Mum’s chin. Got a lovely view of it coming up over the edge of the table. I used to see it every day.
 
-When Vic turned up last night he wrote *Deliver to* on the back of his hand and held out the pen. Behind him I could see right into our old sitting room.
+When we had to draw our mums at school I used to put it about halfway down her neck.
 
-*Dry arch at the flower market. Out by Saturday. Wreath frames coming in.*
+<sub>[← Leon](01-monday.md#leon-2335) · [Leon →](04-thursday.md#leon-2301) · [From the front row →](01-monday.md#leon-1140)</sub>
 
-At reception last night I said just the one night. This morning I went down in my socks and paid for two more. They give you a little envelope to keep the key card in. I've written the room number on it in case I forget. There is a very great pleasure in coming in and putting something down and knowing exactly where it'll be when you get back.
+## Vic 08:12
 
-<sub>[Ben · Wednesday →](03-wednesday.md#ben-moss)　·　[A Week Apart →](#ruth-moss)</sub>
+*To Moira*
 
-## Edie Lowe
+Moira do you know anybody who teaches ballroom who’s got the use of a room on a Thursday at six? Two beginners. We’d like to get going this week if we can. Keep it under your hat for a bit please.
 
-*Right · WAITING SINCE MARCH*
+<sub>[← Vic](01-monday.md#vic-1925) · [Vic →](02-tuesday.md#vic-1610) · [From the front row →](03-wednesday.md#vic-1903)</sub>
 
-Out of the pool at eight. One email from J. Park with eleven attachments. One from Patrick Ives at the city asking if we could hold the footpath piece, which he could buy at any newsagent's on his way to work.
+## Nina 09:41
 
-I rang the laundrette from the changing cubicle. Halfway through giving my full name and job title I had to ask a little boy to please stop looking under the door.
+*Back of the rent notice*
 
-The girl rang back at lunch. Yes to the hands. No to the faces. Would I pay for a drawing instead? I said we had a perfectly good photograph. Long gap, munching at her end.
+52 × 45 = 2,340  
+50 × 45 = 2,250  
+48 × 48 = 2,304
 
-“Would you pay for a perfectly good photograph?”
+~~Large double~~  
+Little single, Bell Street. Monday, Tuesday and Wednesday nights, 48 for the three. Would suit somebody working in town part of the week.
 
-We've paid Leon Park thirty. The crop went through. Two hands, a burnt armrest and the price of a duvet wash. The online edition went up at four. By five we had a man who saw them carry it out specially for the protest.
+You can leave your things in the drawers over the weekend. I’ll want the top one for the sheets.
 
-<sub>[Edie · Wednesday →](03-wednesday.md#edie-lowe)　·　[Waiting Since March →](#june-park)　·　[First Refusal →](#bea-costa)</sub>
+*09:53 · To Nell Price*
 
-## Bea Costa
+Thanks Nell. I’ll keep the lease as it is and try for somebody three nights a week. Could you put that allowance in writing for me please?
 
-*Ticket 617 · red pencil*
+*12:08 · To Olek*
 
-1. Mum cutting out the tiny square of our hands from a printout. “Look how filthy your nails are.”
-2. Barber in the doorway offering me half the photo money. Mum, behind him, making very big YES eyes.
-3. Me saying “I charge thirty for a drawing.” No evidence I can charge anything for a drawing.
-4. Barber looking down at the three fivers still in his hand. Give him a beautiful sad forelock like a horse.
+In the tea room if you’ve got one please. I’m going to wait till I get it in writing from Nell. Thanks for offering.
 
-*Off the edge* — Paid for table 14 at Saturday's fair. One chair included. Extra chair two quid. Said I'd get back to them.
+<sub>[← Nina](01-monday.md#nina-1638) · [Nina →](03-wednesday.md#nina-1221) · [Three nights →](03-wednesday.md#nina-1221)</sub>
 
-<sub>[Bea · Wednesday →](03-wednesday.md#bea-costa)　·　[Table 14 →](03-wednesday.md#leon-park)　·　[First Refusal →](#leon-park)</sub>
+## Edie 10:00
 
-## Leon Park
+*Post · correction on the Saturday column*
 
-*Things I apparently said*
+| Bell Street Library | Last print job | Doors close |
+| --- | --- | --- |
+| Sat 27 Oct | 7.30 pm | 8 pm |
+| Sat 3 Nov onwards | 3.30 pm | 4 pm |
 
-“I charge thirty for a drawing.”
+*Below the line for the desk*
 
-Actually she said it. I told it at the shop from my end and everyone thought I'd said it and we had to start again.
+Saturday’s the last late opening. Please put the date on it even if we run it tomorrow. People keep these.
 
-Mum's just come in with a printout folded down to a little square. Said, “What a lovely picture. Did you get permission?”
+One reader since 2018 confirmed. My note’s gone through.
 
-I said, “You sent it.”
+<sub>[← Edie](01-monday.md#edie-2100) · [Edie →](03-wednesday.md#edie-1110)</sub>
 
-“Yes,” she said. “Did you?”
+## Dev 12:38
 
-<sub>[Leon · Wednesday →](03-wednesday.md#leon-park)　·　[First Refusal →](03-wednesday.md#edie-lowe)</sub>
+*Recorded on the bakery answerphone*
 
-## June Park
+Hello, Dev Shah. This is for the lady who left the two numbers up the bus depot. I’ve tried this one first as there’s no extension on the other one.
 
-*23 October · 2026*  
-Beat a dentist in eleven moves. His own fault, kept asking where I lived.
+Yes, by all means come along and watch if she’d like you to. I’d want to hear it from her on the day.
 
-*2029*  
-Patrick rang about the item in the paper. Very put out. The inspector came in June and found “ample seating” on Bell Street.
+Would you leave me another note please saying which bit looks different. I’ve given this lady a signed statement so I would quite like to know.
 
-Where?
+And tell her to take a copy of it. A fortnight up against a window and that paper’s blank.
 
-He'll get the file.
+<sub>[← Dev](01-monday.md#dev-1035) · [Dev →](03-wednesday.md#dev-0655) · [Two singles →](04-thursday.md#dev-0632)</sub>
 
-Dot says I should have mentioned her by name. I offered to ring the paper. She said it's too late now.
+## Bea 13:01
 
-Ring them in the morning.
+*Back flyleaf of school planner*
 
-<sub>[June · Wednesday →](03-wednesday.md#june-park)　·　[Waiting Since March →](03-wednesday.md#june-park)</sub>
+13.00 STORES
 
-## Gwen Okafor
+Things you could reasonably want from Stores
 
-*IMG 4809 · Carrot sticks in a specimen bag, clean*
+1. ~~a store~~
+2. Tracing paper
 
-There are people on this ward who go for a wee together. I was eleven hours into my shift today before anyone asked me a personal question.
+<sub>[← Bea](01-monday.md#bea-0725) · [Bea →](02-tuesday.md#bea-1846) · [The good side →](02-tuesday.md#bea-1846)</sub>
 
-On the staff fridge a piece of paper says SATURDAY NIGHT. Underneath, in different writing, *Who's got a dressing gown?* and *Gwen, do you eat oranges?*
+## Vic 16:10
 
-I wrote YES to both. I've got until Saturday to get a dressing gown.
+*On the back of Saturday’s order*
 
-<sub>[Gwen · Wednesday →](03-wednesday.md#gwen-okafor)　·　[The Night Bus →](#dev-shah)</sub>
+KEEP OFFCUTS IN WATER
 
-## Dev Shah
+Tried it with the ends off a bunch of stocks. They float up and all go over on their sides.
 
-**12:20 · meal break, river**
+Bring the tea strainer from home to get them out again.
 
-Two goldfish accepted in the novice class. Deliver by 08:15 Sunday, collect after judging, no exceptions. My Saturday turn gets back at 06:40 providing nothing happens, followed by forty minutes home and fifty to the hall. Did the sum on both sides of the entry form.
+<sub>[← Vic](02-tuesday.md#vic-0812) · [Vic →](03-wednesday.md#vic-1903)</sub>
 
-**14:35 · depot**
+## Kit 18:17
 
-What I said about Jan's caravan was that from the outside the curtains looked like two rashers of bacon. Her partner printed the fabric by hand. I knew about the fabric when I said it.
+*On the back of the aquarium*
 
-<sub>[Dev · Wednesday →](03-wednesday.md#dev-shah)　·　[The Night Bus →](03-wednesday.md#dev-shah)</sub>
+~~Show Dad again slow~~  
+Make the full stop bigger.
 
-## Vic Russo
+*18:21 · Phone recording, 11 seconds*
 
-*Eight bars before breakfast. Again after closing.*
+Dad can you put your thumb in your mouth and pull it out and do that noise?
 
-> Sixteen Orchard Street, up over the bread  
-> Two little windows and a chimney pot red
+Hang on I’m getting that bit of the glass out of your way.
 
-Wrote that on the bus when Fran was four. She'd got out of my sight in the fabric market for a minute and when I got her back she knew her full name but where she lived was “at home”.
+Right. Just the once.
 
-Moira wants me to sing it to a chair with a coat over the back. Put Fran's old school blazer on it. Hard going. Put my own jacket on instead and sailed through.
+<sub>[← Kit](01-monday.md#kit-1834) · [Kit →](03-wednesday.md#kit-1630) · [Take two →](03-wednesday.md#kit-1630)</sub>
 
-<sub>[Vic · Wednesday →](03-wednesday.md#vic-russo)　·　[Two Little Windows →](03-wednesday.md#vic-russo)</sub>
+## Bea 18:46
 
-## Nina Baran
+*Two videos · phone propped up on the flat trolley*
 
-**Money in** · 40 from Olek for his half of Dad's present, only six weeks late.
+**0:11** I walk away down the middle of the laundry with a basket on my hip. About halfway down I remember to walk normally and from there on it’s terrible.
 
-**Money out** · 11.50, white paint to go over the orange line on the wall. The sofa was right up against it for years. It's the colour of the inside of a peach.
+**0:23** I put the basket down beside the phone. Walk away. Come back. Lean right in to see which bit you press to stop it.
 
-Nell sent the forms for the lodger. One box for people with a key, about the length of my little finger.
+*18:52 · To Mum, with the first six seconds of the second video*
 
-Rang Olek. He made five when he did the lock. You and me and Sal and Leon and Ben.
+look who i am from the back
 
-He said, “Do you want me to make another one?”
+<sub>[← Bea](02-tuesday.md#bea-1301) · [Bea →](03-wednesday.md#bea-1235) · [The good side →](03-wednesday.md#bea-1235)</sub>
 
-<sub>[Nina · Wednesday →](03-wednesday.md#nina-baran)　·　[Double Eight →](#sal-haddad)</sub>
+## June 22:30
 
-## Sal Haddad
+*Five-year diary*
 
-*Under the railway bridge · waiting for the lights*
+What I said was Wait till they’ve all gone and I’ll ask you properly.
 
-Came past the flat just as Nina was doing the wall. All that newspaper taped over the glass. She had the big light on and I could see her singing something with her front teeth out the way she does when she's being a rabbit.
+For years I thought that was rather a lovely thing to have said.
 
-We used to have a whole family of them. The dad worked at the bank and ate all the paying-in slips. God, when did we last do the rabbits?
-
-I was going to go up. I've got a bag of wet towels in the back from a job so I'd even got a reason.
-
-Lights.
-
-<sub>[Sal · Wednesday →](03-wednesday.md#sal-haddad)　·　[Double Eight →](03-wednesday.md#gwen-okafor)</sub>
-
-## Kit Moss
-
-*Folded bit*
-
-Dad came back for his charger so I got him to do the bit where the hotel floods. He forgot which fish knows it's water.
-
-A little brown moth was walking about on the lampshade. On the screen of the phone it looked GIGANTIC. You could see its feet testing the next bit of paper.
-
-Room 8 is let.
-
-<sub>[Kit · Wednesday →](03-wednesday.md#kit-moss)　·　[The Hotel with Stairs →](03-wednesday.md#kit-moss)</sub>
-
-## Ruth Moss
-
-*Draft to Mags · RE the four o'clock*
-
-Yes, the one with the horrible twins. Get the seats by the aisle in case I need to go and have a little stand in the foyer.
-
-I saw the sofa from Nina's on the *Post* site at work. I could pick it out of a line-up. There's a cigarette burn in the arm where my elbow used to go when I nursed Kit. We'd go over every Thursday and they'd put a cushion under my elbow and bring me things cut up small enough to eat with a fork.
-
-Ben was here for an hour this evening. When he went there were two of those miserable little tubs of milk with foil lids on the counter.
-
-Mags, where's he sleeping?
-
-*Sent instead*
-
-> Aisle please.
-
-<sub>[Ruth · Wednesday →](03-wednesday.md#ruth-moss)　·　[A Week Apart →](03-wednesday.md#ruth-moss)</sub>
+<sub>[← June](01-monday.md#june-1211) · [June →](03-wednesday.md#june-1030) · [The last couple →](05-friday.md#june-2115)</sub>
 
 ---
 
-[← Monday](01-monday.md)　·　[All stories](../README.md)　·　[Wednesday →](03-wednesday.md)
+[← Monday](01-monday.md) · [Parallel Stories](../README.md) · [Wednesday →](03-wednesday.md)

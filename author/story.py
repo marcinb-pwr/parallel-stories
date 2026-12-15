@@ -50,9 +50,11 @@ def anchors(path):
 
 
 def change(edges, row):
+    """Apply one change and return any previous edge displaced by a set."""
     subject, rel, obj = row["from"], row["rel"], row["to"]
     key = subject, rel, obj
     op = row["op"]
+    displaced = None
     if op == "remove":
         require(key in edges, f"Cannot remove missing edge {row}")
         del edges[key]
@@ -61,11 +63,14 @@ def change(edges, row):
         require(op == "set", f"Use set for {rel} in {row}")
         for old in list(edges):
             if old[:2] == key[:2]:
+                if old != key:
+                    displaced = old
                 del edges[old]
     else:
         require(op == "add", f"Use add for {rel} in {row}")
         require(key not in edges, f"Repeated edge {row}")
     edges[key] = row["record"]
+    return displaced
 
 
 class Story:
@@ -187,16 +192,25 @@ class Story:
     def graph(self, node=None, view="world", cutoff=None, history=False, dot=False):
         if node:
             require(node in self.labels, f"Unknown node {node}")
-        edges = self.snapshot(view, cutoff)
         if history:
+            require(view == "world" or view in self.writers, f"Unknown view {view}")
+            # Replay before filtering. The old holder may only occur on the
+            # displaced edge, never in the record assigning the new holder.
+            edges = {}
             for name, event in self.through(cutoff):
                 for row in self.changes.get(name, []):
-                    if row["view"] == view and (not node or node in (row["from"], row["to"])):
-                        ref = " " + name if view == "world" else ""
+                    if row["view"] != view:
+                        continue
+                    ref = " " + name if view == "world" else ""
+                    old = change(edges, row)
+                    if old and (not node or node in (old[0], old[2])):
+                        yield f"{event['at']}{ref}  remove {' '.join(old)}"
+                    if not node or node in (row["from"], row["to"]):
                         yield (f"{event['at']}{ref}  {row['op']} "
                                f"{row['from']} {row['rel']} {row['to']}")
             return
 
+        edges = self.snapshot(view, cutoff)
         selected = [(s, r, o) for s, r, o in sorted(edges) if not node or node in (s, o)]
         if dot:
             yield 'digraph Story {'

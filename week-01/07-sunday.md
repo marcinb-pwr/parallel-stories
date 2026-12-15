@@ -1,226 +1,211 @@
-# Sunday, 28 October
+# Sunday · 28 October 2029
 
-*01:17*　·　[All stories](../README.md)
+[← Saturday](06-saturday.md) · [Parallel Stories](../README.md)
 
-## Gwen Okafor
+## Dev 01:17 first
 
-*IMG 4847 · Noobia General · 01:17*
+*Shift log · late 6*
 
-The bus pulled up and Len came running out in the dressing gown flapping behind him. I came after him in my scrubs. Right by the open doors he turned round and said, “Well, what am I supposed to do with all these oranges?”
+Bell St. One to Station. Suitcase had to go in the chair space. Asked her to stay with it as even up against the backrest it was inclined to go places.
 
-I said, “You were only meant to take ONE.”
+01.24 Station. Down to help her off. There’s a little pedal on those now you can put your foot on to lock the wheels. She showed me once we had it out on the pavement.
 
-Bottom came out of the bag. Oranges everywhere. One went up the step into the bus and the driver bent down and rolled it back to me.
+<sub>[← Dev](05-friday.md#dev-1244) · [Dev →](07-sunday.md#dev-0159-first) · [Two singles →](07-sunday.md#dev-0159-first)</sub>
 
-All those hours rehearsing in a corridor and we got a small smile off a man in a knitted hat.
+## Gwen 01:48 first
 
-*IMG 4848 · Noobia General · 01:17*
+*To Dad*
 
-The bus pulled up and Len came running out in the dressing gown flapping behind him. I came after him in my scrubs. Right by the open doors he turned round and said, “Well, what am I supposed to do with all these oranges?”
+I’ve eaten hers as well
 
-I said, “You were only meant to take ONE.”
+<sub>[← Gwen](06-saturday.md#gwen-1832) · [Gwen →](07-sunday.md#gwen-0106-second) · [An extra turn →](07-sunday.md#gwen-0106-second)</sub>
 
-This time he was out of his seat before the first one hit the ground.
+## Dev 01:59 first
 
-<sub>[Other diaries](../README.md#diaries)　·　[The Night Bus →](#dev-shah)</sub>
+*Shift log*
 
-## Dev Shah
+End of Bell St. Cab clock went straight to 01.00. Machine a good forty seconds after it. Left wristwatch alone.
 
-**01:17 · General**  
-Dropped fruit. Recovered one. Departed on time.
+<sub>[← Dev](07-sunday.md#dev-0117-first) · [Dev →](07-sunday.md#dev-0117-second) · [Two singles →](07-sunday.md#dev-0117-second)</sub>
 
-**01:48 · Eastgate, stand 3**  
-Petrol station next to the rank. Two nets of nine at 3.60, put on personal card. Borrowed scissors.
+## Gwen 01:06 second
 
-**01:17 · General**  
-Dropped fruit. Returned eighteen.
+*To Dad*
 
-The porter got his gown caught under his heel trying to field them all. The woman in blue sat down very suddenly on the kerb, laughing so hard I had a moment's doubt whether she could get back up. Whole of the upstairs window at the hospital full of faces.
+Thieving cow
 
-**01:20** · Departed two minutes down.
+<sub>[← Gwen](07-sunday.md#gwen-0148-first) · [Gwen →](07-sunday.md#gwen-1023) · [An extra turn →](01-monday.md#gwen-0806)</sub>
 
-**06:43** · Booked off. Extra hour showing correctly on sheet.
+## Dev 01:17 second
 
-**11:35** · Woken by phone. Number One disqualified, wrong tail for class. Number Two fourth out of five. Martin had made a video of the entire judging with a running commentary for me. Watched it twice in bed. Have asked if they fancy coming round for a roast next Sunday.
+*Shift log*
 
-<sub>[Other diaries](../README.md#diaries)　·　[The Night Bus · end](../README.md#stories)</sub>
+Bell St. Same woman minus case. One to Depot.
 
-## Vic Russo
+I asked her how the devil she’d got back up here. She said she’d walked. I said it was a fair old walk and she said yes it was.
 
-*Shop shut. At home, piano app on Fran's phone.*
+01.24 Station. Stopped and opened up. Nobody on or off. Entirely out of habit. Got a lovely view in the mirror of her sitting there shaking her head at me.
 
-> Forty-nine, the blue front door  
-> Bang on the knocker, count to four  
-> If the dog comes first then wait for Mum  
-> He's got no thumbs, he's got no thumbs
+01.41 Depot end. Off by front. She wanted to know did I go all the way round again.
 
-We tried doing the two tunes at the same time. Takes a bit of holding your nerve on *river* when you've got somebody next to you going on about the dog.
+I said yes.
 
-Managed eight bars. Again next Sunday, same time.
+I wish now I’d asked her.
 
-On the running order for December in her handwriting, *second dance — Dad*.
+<sub>[← Dev](07-sunday.md#dev-0159-first) · [Dev →](07-sunday.md#dev-0552) · [Two singles →](07-sunday.md#dev-0552)</sub>
 
-Must find out how fast.
+## Dev 05:52
 
-<sub>[Other diaries](../README.md#diaries)　·　[Two Little Windows · end](../README.md#stories)</sub>
+*To Jan*
 
-## Bea Costa
+Have you still got the first one Jan where I’ve got my eyes shut
 
-*Ticket 663 · black brush pen*
+It’s the only one you can actually see his hand taking the card
 
-1. Orange sofa by the big window. Mum at the back sink stuffing newspaper into a wet pair of trainers.
-2. Front door. Man holding a double duvet in both arms. Behind him a woman with a green trolley. Behind her, June. Same trolley. Rub out one of these women.
-3. Me taping the new sign to the glass. **YOU CAN WAIT FOR THE 6 IN HERE.** One drawing of a bus for people on the other side who'll see the writing backwards.
-4. Wide shot from across the street. June and me on the sofa, heads bent together over the dog book. Leave a big white gap where the bus goes past.
+<sub>[← Dev](07-sunday.md#dev-0117-second) · [All diaries](../README.md#diaries) · [End of Two singles](../README.md#stories)</sub>
 
-*On the back* — B9 gives you the dog. B8 gives you the same dog from a slightly different angle. Liv says it's a series.
+## Sal 09:29
 
-<sub>[Other diaries](../README.md#diaries)　·　[Waiting Since March →](#june-park)　·　[Table 14 →](#edie-lowe)</sub>
+*Draft to Nina*
 
-## June Park
+I’m going round the block once more and if I’m still early after that I’m afraid you’re having me early
 
-*28 October · 2025*  
-Ate a pear over the sink. Beautiful. Ask Dot what they're called.
+<sub>[← Sal](06-saturday.md#sal-1132) · [All diaries](../README.md#diaries) · [The long way back →](07-sunday.md#nina-0932)</sub>
 
-*2029*  
-Conference pears.
+## Nina 09:32
 
-Dot came in on the ten past twelve. She'd seen me in the window from the top deck. Sat herself down on the other side of the girl with the dog book.
+*To Sal*
 
-“So did we win?”
+If you’re early you can knock. I’ve been sitting on the stairs in my coat since quarter past.
 
-I told her the exact position as regards November.
+<sub>[← Nina](06-saturday.md#nina-1548) · [All diaries](../README.md#diaries) · [End of The long way back](../README.md#stories)</sub>
 
-We sat through three buses having a good look at everybody's washing. On the way home she took my arm going up the hill. I kept my mouth shut about the dancing till we got to the top.
+## June 10:04
 
-<sub>[Other diaries](../README.md#diaries)　·　[Waiting Since March · end](../README.md#stories)</sub>
+*To Dot*
 
-## Edie Lowe
+Could you find out if there’s anywhere your end does an afternoon dance
 
-*Right · Sunday football results, cut square with the kitchen scissors*
+I could come over on Thursdays
 
-A reader sent in a photo of two old girls and a youngster sitting together in the laundrette under a sign about the number 6. Wanted to know if we could do a follow-up.
+<sub>[← June](06-saturday.md#june-2202) · [All diaries](../README.md#diaries) · [End of The last couple](../README.md#stories)</sub>
 
-I rang the shop. The girl on duty asked how much we'd pay. I said thirty for the photo. She said, “How about thirty for a drawing?”
+## Gwen 10:23
 
-This time I asked how soon she could get it to me.
+*Caption saved on phone*
 
-Callum's spent the afternoon on his stomach on the carpet doing goalmouth action in coloured pencil. There's a little crowd behind the net, each one wearing a different scarf. He says I can have first refusal.
+*Breakfast at the baths. Two pots of tea on the wide sill overlooking the learners’ pool.*
 
-<sub>[Other diaries](../README.md#diaries)　·　[Table 14 · end](../README.md#stories)　·　[First Refusal →](#leon-park)</sub>
+It’s a lovely place to have a little difficulty saying something. You can take a whole length over it and if you get a slow one coming back you’re laughing.
 
-## Leon Park
+I said I was sorry about the packed lunch.
 
-*At home · no customers*
+The night I finished with Yvonne I went home and did her a packed lunch for work in the morning. I even did the thing with the cucumber where you take a strip off all down the length of it with the peeler then leave a strip then take a strip off so you get pretty little wheels.
 
-Tried a story on Ben while he was doing up his bag. It's about a bloke who's so desperate for something to say onstage he offers a friend a place to sleep in exchange for five minutes of his worst night.
+I’d brought my swimming things along today in case it was all over by ten past eight and I still had to live till lunchtime.
 
-Ben said, “Is that what you thought we were doing?”
+At twenty to ten when I asked Yvonne if I could kiss her I had the little foil lid off the butter stuck to the heel of my hand.
 
-I had a good long go at folding the sheet on my own. Eventually he took the other end.
+<sub>[← Gwen](07-sunday.md#gwen-0106-second) · [All diaries](../README.md#diaries) · [End of An extra turn](../README.md#stories)</sub>
 
-Got a lovely laugh out of him in the end. Had the two corners in my hands and ducked down behind the middle and came up with my glasses all squint.
+## Vic 11:08
 
-Can't put that in the book really. You'd need Ben there holding the sheet.
+*Voice message to Moira*
 
-<sub>[Other diaries](../README.md#diaries)　·　[A Week Apart →](#ben-moss)　·　[First Refusal · end](../README.md#stories)</sub>
+Moira next time we do mine would you have a look and see if you can see my tongue on the high bit of the second verse?
 
-## Sal Haddad
+Don’t tell me you’re going to look.
 
-*In the stairwell at Nina's · whispering*
+I’ve been sitting out here in the van with the mirror down and it turns out just before I go up for it I shut my eyes.
 
-Message last night said, “Which side of the road are you on?”
+<sub>[← Vic](04-thursday.md#vic-2115) · [All diaries](../README.md#diaries) · [End of From the front row](../README.md#stories)</sub>
 
-Then this cab goes past the wrong way. I can see her in the back with her hands cupped round her eyes against the glass. I wave. Nothing. Two minutes later, same cab, other way.
+## Edie 12:20
 
-Finally I catch them at the lights by the bridge.
+*Front-page scrapbook*
 
-And the nicest thing. Once I'm in, he reaches up and tips the mirror till it's pointing at the roof.
+*Bell Street, late 1987. Post files. Lift the tissue to see it properly.*
 
-Today I've helped the new girl up with her boxes. I've got my coat. I'm standing here doing the pockets.
+*In blue biro on the tissue*
 
-Found a tape measure.
+9　　　　　 ↓　　　　　 11
 
-<sub>[Other diaries](../README.md#diaries)　·　[Double Eight →](#nina-baran)</sub>
+Blow this bit up again if you ever get the chance, Cal. I want to see if that’s an iron boot scraper curled over at the top like the end of a fiddle.
 
-## Nina Baran
+I used to have to change hands with the bin bag to get past one of those.
 
-**Household, two adults, starting today**
+<sub>[← Edie](04-thursday.md#edie-0945) · [All diaries](../README.md#diaries) · [The good side →](07-sunday.md#bea-1540)</sub>
 
-**Amendment to yesterday** · Taxi 18.60 including tip. Keep the receipt.
+## Bea 15:40
 
-Keys accounted for 5. One each for me and Gwen. Three in the blue tin.
+*Inside the lid of a washing powder box*
 
-Gwen put her little table up in the kitchen. The two of us had lunch off it with our knees hanging out either end. Afterwards she took the table away and went to bed. I've been sitting here doing my accounts on a tray in the space where she was.
+Six goes at Fran from the front.
 
-Thursday dinner's moving to Sal's. I keep thinking of other things I could take and then reminding myself there'll be plates there.
+In five of them I’ve been very fair about my ears.
 
-**Found property** · One tape measure, in very good condition. The receipt for the other is in here somewhere.
+<sub>[← Bea](04-thursday.md#bea-1315) · [All diaries](../README.md#diaries) · [End of The good side](../README.md#stories)</sub>
 
-<sub>[Other diaries](../README.md#diaries)　·　[Double Eight · end](../README.md#stories)</sub>
+## Ruth 16:48
 
-## Ben Moss
+*Draft to Mags · The bit of the Post with the flats in*
 
-*River path, dusk. Starlings gathering on the wires.*
+If I leave it behind in the morning will you keep it for me please. I’ve put it in my bag twice today and both times I’ve been back in to get it out in case you wanted to do the crossword.
 
-Ruth told me about going round and round the roundabout and I was so relieved I made a bad mistake. I said, “There you are, then.”
+I did our sums on the back of it this morning and we came out of it quite well even allowing for a couple of hundred up front for things we’d both want to keep. I’d willingly buy another bed to have the good frying pan.
 
-She got up and took her cake to another table.
+There’s a downstairs one with a little paved yard you get to down three steps from the kitchen and I’ve been out there most of the afternoon getting the muck out between the flags with an old dinner knife.
 
-I sat there looking at the back of her head. After a bit I went and sat opposite her and we started again. I didn't know she'd been having her tea standing up on Thursdays.
+I’ve just seen what I’ve done. I’ve got Ben’s wages coming in at both houses.
 
-This morning I told the others to count me out this week.
+<sub>[← Ruth](05-friday.md#ruth-0917) · [Ruth →](07-sunday.md#ruth-2014) · [Half past five →](07-sunday.md#ben-2010)</sub>
 
-*Same wires on the way back. Empty.*
+## Kit 17:42
 
-Rang my own bell. Could hear Kit running the length of the hall inside.
+*Voice message to Mum*
 
-<sub>[Other diaries](../README.md#diaries)　·　[A Week Apart →](#kit-moss)</sub>
+Mum I’ve sent you my film. Can you leave it a minute and get Auntie Mags to ring me on hers, the kind where you can see, and then she can hold hers up so I can see you watching it on yours.
 
-## Kit Moss
+If she wants to see it too you can prop hers up in the little toast rack. The end one’s wider.
 
-*Folded bit, last bit*
+<sub>[← Kit](06-saturday.md#kit-1532) · [All diaries](../README.md#diaries) · [End of Take two](../README.md#stories)</sub>
 
-We had the premiere on the wall over the radiator. Everyone had to sit on the bed.
+## Ben 20:10
 
-You see the little moth in the glass all the way up the stairs and when the seventh fish gets to the roof he tips the glass and it flies out into the night.
+*To Ruth*
 
-Everyone did a little sigh.
+What time are you coming home?
 
-Then the credits start. It's a black screen with a white square in the middle saying who did what.
+<sub>[← Ben](05-friday.md#ben-2217) · [Ben →](07-sunday.md#ben-2025) · [Half past five →](07-sunday.md#ruth-2014)</sub>
 
-**WHACK**
+## Ruth 20:14
 
-The moth comes back and hits the white square.
+*To Ben*
 
-Mags dropped a whole bowl of nuts. Dad laughed so much he had to lie down. Mum asked to see the last eleven seconds again and this time she watched me instead of the film.
+About half six tomorrow morning. Will you still be in bed?
 
-Missing from props. One glass.
+*20:16*
 
-<sub>[Other diaries](../README.md#diaries)　·　[A Week Apart →](#ruth-moss)　·　[The Hotel with Stairs · end](../README.md#stories)</sub>
+I’d like to get in with you for a bit before we have to get up.
 
-## Ruth Moss
+*20:22*
 
-*To Mags · RE the four o'clock*
+Would you put the chain on tonight please. I know I said to leave it off but I’d sooner have to ring the bell if I change my mind again.
 
-I found a piece of your perfume bottle in my bed.
+<sub>[← Ruth](07-sunday.md#ruth-1648) · [All diaries](../README.md#diaries) · [Half past five →](07-sunday.md#ben-2025)</sub>
 
-I've laid out a week's worth of Kit's things on the landing. Then I thought, what am I doing, and put them back in the drawers. Ben knows where her drawers are.
+## Ben 20:25
 
-Any chance I could have your sofa for a week or so?
+*To Ruth*
 
-*Sent · 21:06*
+It’s on. Try my phone first whatever time you get here. I’ll come down.
 
-*From Mags · 21:08*
+*20:38*
 
-> Course you can. Do you want me to be in when you get here?
+I’d like that too. Could we leave talking about the week till we’re up and dressed please
 
-*Sent · 21:09*
-
-> Yes please.
-
-<sub>[Other diaries](../README.md#diaries)　·　[A Week Apart · end](../README.md#stories)</sub>
+<sub>[← Ben](07-sunday.md#ben-2010) · [All diaries](../README.md#diaries) · [End of Half past five](../README.md#stories)</sub>
 
 ---
 
-[← Saturday](06-saturday.md)　·　[All stories](../README.md)
+[← Saturday](06-saturday.md) · [Parallel Stories](../README.md)

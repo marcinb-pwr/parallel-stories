@@ -1,185 +1,543 @@
-# Monday, 22 October
+# Monday · 22 October 2029
 
-*Across the arms*　·　[All stories](../README.md)
+[Parallel Stories](../README.md) · [Tuesday →](02-tuesday.md)
 
-## Nina Baran
+## Dev 06:16
 
-**07:14** · Ben
+*Shift log · early 6*
 
-> Any chance I could have your sofa for a week or so?
+Bell St. Due off 06.14. Off 06.16. Both minutes mine.
 
-**07:38** · 8.90, tape measure
+White mac, usually has a loaf under one arm. Asked would I be good enough to act as a witness.
 
-We own two of these. If either of them turns up I can still take this one back.
+I said what to.
 
-**07:46** · 204 across the arms, 86 deep, feet unscrew. Told him he could keep it. He's put *Brilliant, thanks.*
+“I’m going to get on your bus.”
 
-I had to sit down on it for a minute.
+She passed me the bread to mind. I was still looking for somewhere to put it when she asked if I’d seen her take hold of either rail. I said I’d missed it so off she got again.
 
-**07:52** · 3.00 to put the room advert back at the top. New picture as soon as the room's empty.
+Second go she put a hand over each ear and came up sideways, right foot first. Floor down both times.
 
-<sub>[Nina · Tuesday →](02-tuesday.md#nina-baran)　·　[A Week Apart →](#ben-moss)</sub>
+**06.29 Noobia General**  
+One down. Wrote out the following for her on the end of the ticket roll.
 
-## Ben Moss
+> I saw the bearer board the number 6 at Bell Street this morning without holding on to anything.
 
-*Station forecourt, 07:46. Jackdaw, 2.*
+Dated and signed, staff no.
 
-Pulling at the zip of a schoolbag while the owner ate a hot roll. One braced a foot on the bag. Considerable force.
+Second go I’d put the loaf on my knees to have both hands free.
 
-I sat on the wall with my overnight things and wrote “Brilliant, thanks.”
+<sub>[Dev →](01-monday.md#dev-1035) · [Two singles →](01-monday.md#dev-1035)</sub>
 
-I typed *Actually* and, holding the phone in one hand in case the rest came to me, bought a roll myself. Watched the woman split it and spread the butter right out to the corners with the back of a hot spoon.
+## Ben 07:10
 
-Then Sal rang to say she could get us a van.
+*Kitchen window*
 
-<sub>[Ben · Tuesday →](02-tuesday.md#ben-moss)　·　[A Week Apart →](#ruth-moss)</sub>
+Blackbird ♀ under the hedge, flicking wet leaves aside with her bill. One went right across the path.
 
-## Ruth Moss
+I put the bag down on the toes of my left shoe. There are four little brass feet on the bottom and I’d already made that noise once.
 
-*Draft to Mags · RE your film times*
+<sub>[Ben →](01-monday.md#ben-0724) · [Half past five →](01-monday.md#ruth-0806)</sub>
 
-Mags, if I tell you about Sunday you'll come over with that bag of cleaning stuff and I do want you to come over but I can't have you see how we've been living.
+## Ben 07:24
 
-There was a towel on the landing for so long that we were all stepping over it in the dark. Yesterday Ben picked it up. I thought, thank God, one of us has done it, and he went on standing there with it bunched up under his chin.
+*Messages to Ruth*
 
-You know when I ring home from work and say I'm going to be an hour late? Sometimes, he said, that's the best part of his day.
+Could we tell Kit together when I get back from school? I can be home by four. I’m going to ask Nina if I can stay there tonight.
 
-I think he was waiting for me to say it back so we could have a good old laugh about married life.
+*07:29*
 
-Anyway he wants a week to think. I said fine, you pack.
+I’d like to work out with you which evenings I can come and do the fish so we can say when. Otherwise I can see them all lined up on the table every night.
 
-*Sent instead*
+<sub>[← Ben](01-monday.md#ben-0710) · [Ben →](01-monday.md#ben-0741)</sub>
 
-> Can you do the four o'clock on Saturday?
+## Bea 07:25
 
-<sub>[Ruth · Tuesday →](02-tuesday.md#ruth-moss)　·　[A Week Apart →](02-tuesday.md#ben-moss)</sub>
+*Laundry ticket · long half*
 
-## Vic Russo
+**1**  
+A little square photo of two white trainers on a bus stop bench. The laces have been done up in fat bows for the occasion.
 
-*Low notes, walking from the market to the stall.*
+**worn twice · 110**
 
-Held the last note for eight seconds today. Could have gone longer but a woman wanted lilies.
+> would u take 80
 
-At half past two the hotel rang. Could I do seventy little bowls by six? I said yes with my hand on the bit of paper that said SAL VAN FOUR THIRTY.
+**2**  
+A girl at either end of the bench. Each has on one white trainer and one black school shoe. Between them there’s room for a third girl and quite a bit of shopping.
 
-If you bend to pick up a bucket in the middle of a low note you come back up singing like a much younger man.
+“Eighty.”
 
-<sub>[Vic · Tuesday →](02-tuesday.md#vic-russo)　·　[Two Little Windows →](#sal-haddad)</sub>
+“Ask for ninety.”
 
-## Sal Haddad
+**3**  
+Under the bench. One black school shoe has got the toe of the other one tucked under its strap.
 
-*Van · parked · 17:36*
+> go on then 90
 
-Vic's just told me he's five minutes away. You can hear the little squeak the scissors make when he cuts the ribbons.
+**4**  
+Two hands round one phone. One girl’s picking the silver polish off the other girl’s thumbnail.
 
-Ben's gone in the wash place to get a plaster. Took all the skin off one knuckle getting that great orange bastard round the bend on the second floor. I said which end do you want at yours, window or telly, so we know how to load it? And he said, so nicely, “Let's have a little sit first.”
+> sorry we got back together
 
-God, we did have some good sits on that thing.
+*On the little half, folded writing in*
 
-Hang on. Rina wants it out of the doorway.
+How much do they give you?
 
-<sub>[Sal · Tuesday →](02-tuesday.md#sal-haddad)　·　[Double Eight →](#gwen-okafor)　·　[Two Little Windows →](02-tuesday.md#vic-russo)</sub>
+If it’s nothing can we go in together and ask for lunch
 
-## Bea Costa
+Bea Costa
 
-*Ticket 611 · ballpoint*
+I can do Thursdays
 
-1. Old lady puts her hand out.
-2. I help her up.
-3. She doesn't get up.
-4. Close-up on our hands. Mine's got the price of a duvet wash on it.
+*Outside*
 
-*Along the perforation* — In the real version I have the envelope with the table money tucked under my arm the whole time like a hen trying to hatch twenty-five quid.
+For ~~the other~~ the kid who draws on the backs of the menus
 
-<sub>[Bea · Tuesday →](02-tuesday.md#bea-costa)　·　[Table 14 →](#june-park)</sub>
+<sub>[Bea →](02-tuesday.md#bea-1301) · [The good side →](02-tuesday.md#bea-1301)</sub>
 
-## Dev Shah
+## Ben 07:41
 
-**17:42 · Bell Street**  
-Usual lady, green trolley, waved me on. Young one beside her waving me in. Stopped. Neither boarded.
+*To Nina*
 
-Orange three-seater over the old bench bolts. Excellent clearance. Somebody's put a beer mat under the short leg.
+Could I sleep on your sofa tonight? I’ve asked Ruth for a week apart.
 
-**18:05 · relief**  
-Jan looked at my swap slip. Said she'd sooner work the bottom of the river. I'd understood we were on speaking terms again.
+*07:48*
 
-<sub>[Dev · Tuesday →](02-tuesday.md#dev-shah)　·　[Waiting Since March →](#june-park)</sub>
+I’ve got money for a room. I just think I’d quite like to hear you going about the place.
 
-## June Park
+<sub>[← Ben](01-monday.md#ben-0724) · [Ben →](01-monday.md#ben-0826) · [Half past five →](01-monday.md#nina-0754) · [Three nights →](01-monday.md#nina-0754)</sub>
 
-*22 October · 2028*  
-Dot waited twenty minutes for me in the rain. Must put my watch five minutes fast.
+## Nina 07:42
 
-*2029*  
-It's still fast. All that happens is I take five minutes off.
+*To Olek*
 
-The girl had hold of my hand by then. I let the six go. There's another in twelve minutes and what was there to go home for? A pear.
+Rina’s dug a little brass plate out from behind one of the dryers
 
-Asked Leon for the original, the one you can blow up. Sent it to the paper with my letters. Took till ten past nine to get them all the right way up.
+WOULD THE LAST COUPLE PLEASE SWITCH OFF THE HALL LIGHT
 
-<sub>[June · Tuesday →](02-tuesday.md#june-park)　·　[Waiting Since March →](#leon-park)　·　[Table 14 →](02-tuesday.md#bea-costa)</sub>
+How long do you suppose you got at the switch to talk it over
 
-## Leon Park
+<sub>[Nina →](01-monday.md#nina-0754) · [The last couple →](01-monday.md#june-0918)</sub>
 
-*Shop, then five minutes at the Anchor*
+## Nina 07:54
 
-“Good to see the council finally got round to the seating.”
+*To Ben*
 
-Six laughing faces in the family chat. Mum's put “Who else have you sent this to Leon” without the little kiss.
+Yes love. If you’ve still got your key go straight up. Otherwise I’m in at half five.
 
-Tried it upstairs. Had to explain about the roadworks, by which point a bloke at the back had finished explaining it to everybody at his table. His version got a much bigger laugh. Something about them coming tomorrow to put in the downstairs toilet.
+You can have the little room if you want a bed. You can hear me butter toast from in there.
 
-Get his name off Yusuf.
+<sub>[← Nina](01-monday.md#nina-0742) · [Nina →](01-monday.md#nina-1230) · [Half past five →](01-monday.md#ruth-1009) · [Three nights →](02-tuesday.md#nina-0941)</sub>
 
-<sub>[Leon · Tuesday →](02-tuesday.md#leon-park)　·　[Waiting Since March →](02-tuesday.md#edie-lowe)　·　[First Refusal →](#edie-lowe)</sub>
+## Ruth 08:06
 
-## Gwen Okafor
+*Draft to Mags · Have you got a minute*
 
-*IMG 4802 · Toast, 4:10 pm*
+If you take the rota up to the canteen on a clipboard you can get a good hour to yourself up there. When the door goes you put the end of your biro on a name. You do have to move it along the row a bit while they make their tea or it looks as if you’ve been waiting to have a word with them.
 
-Slept till the second sun got past the edge of the blind. The woman about the room said her friends might still come round on Thursdays. Tried to sound like I'd have to think about that.
+That’s where I read all those books you lent me in the summer.
 
-*IMG 4803 · Same toast on the windowsill*
+They’re taking the canteen out this weekend and ever since they first mentioned it I’ve been trying to think where else I could go and do that.
 
-The little table in the catalogue folds down to three slices and the crust off one more. You'll be pleased to hear, Dad, that the measuring system we developed in the camping shop is still in use.
+Ben told me yesterday that sometimes when I ring to say I’ll be late getting home he gets a bit of a lift.
 
-<sub>[Gwen · Tuesday →](02-tuesday.md#gwen-okafor)　·　[Double Eight →](02-tuesday.md#nina-baran)　·　[The Night Bus →](02-tuesday.md#gwen-okafor)</sub>
+He asked for a week and I told him to pack and by the time I’d got into bed beside him I’d pretty well settled on the back stairs by the bakery. There’s a lovely long window there and you can see right down into the bus station.
 
-## Edie Lowe
+<sub>[Ruth →](01-monday.md#ruth-0819) · [Half past five →](01-monday.md#ruth-0819)</sub>
 
-*Right-hand page · RIVER FOOTPATH TO REOPEN IN STAGES*
+## Gwen 08:06
 
-On the left I'm sticking the note Callum brought home in his boot.
+*Sent to Dad*
 
-> Please supply a photograph of your child doing something they love. Landscape if possible.
+*A sliced loaf in its clear bag. A thick yellow seam of egg and cress every other slice.*
 
-I have six thousand photographs of my son in goal and in every single one he's a green speck in the distance or his back's to me. I found a nice one of him asleep in the car with his mouth open and his hand still in the crisps.
+Look I’ve put it back together
 
-He has exercised his veto.
+Dad will you play please I’d like to get rid of this Q before November
 
-<sub>[Edie · Tuesday →](02-tuesday.md#edie-lowe)　·　[First Refusal →](02-tuesday.md#edie-lowe)</sub>
+*08:14 · Caption saved on phone*
 
-## Kit Moss
+I had my bit ready. Oh well if you’re coming my way I’ll do us some breakfast.
 
-*For school*
+It needed somebody to say they were starving.
 
-This week we are eating on trays like in an aeroplane. Dad took the little toothpaste from the drawer for going away. You get three days out of that if you are nine.
+In the end I said I was starving and of course that put me on the wrong side of the invitation.
 
-*Folded bit*
+I did get to say the whole thing out loud sitting doing up my shoe next to the cardigan outside maternity. Still got its little Back in ten minutes ticket on. I think it’s doing a double.
 
-**THE HOTEL WITH STAIRS**  
-A film by Kit Moss
+<sub>[Gwen →](01-monday.md#gwen-1621) · [An extra turn →](01-monday.md#gwen-1621)</sub>
 
-Seven fish get a hotel in a will. In the night a pipe bursts and the hotel fills up. Only one fish knows it's water.
+## Ruth 08:19
 
-Things still needed
+*To Mags*
 
-- a LOT of blue
-- a way of making a noise like a whole building filling up
-- somebody to be in room 8
+Could I come round straight from work and have my tea with you tonight? I need to tell you something about me and Ben and I’d like to get through quite a bit of it before you start on him.
 
-<sub>[Kit · Tuesday →](02-tuesday.md#kit-moss)　·　[The Hotel with Stairs →](02-tuesday.md#kit-moss)</sub>
+*08:23 · To Ben*
+
+I’ve asked Mags if I can go round there for tea. I’d like to be the one who goes away for the week. Can I ring you at ten?
+
+<sub>[← Ruth](01-monday.md#ruth-0806) · [Ruth →](01-monday.md#ruth-1009) · [Half past five →](01-monday.md#ben-0826)</sub>
+
+## Ben 08:26
+
+*To Ruth*
+
+Yes, ring at ten.
+
+*08:32*
+
+I do want to go, Ruth. I want to be somewhere at half past five and think I might stay another hour.
+
+<sub>[← Ben](01-monday.md#ben-0741) · [Ben →](01-monday.md#ben-1846) · [Half past five →](01-monday.md#ben-0741)</sub>
+
+## June 09:18
+
+*To Dot*
+
+Rina at the wash has found a little brass plate down the back of a dryer
+
+WOULD THE LAST COUPLE PLEASE SWITCH OFF THE HALL LIGHT
+
+That’ll be from the dancing upstairs surely. Where was the switch Dot? I’ve been up and down those stairs in my head all through the spin.
+
+*10:10 · Five-year diary*
+
+Third gap in the banisters up from the turn. Sitting here at the table thinking about getting my hand through I’ve actually taken my watch off.
+
+I’d started off writing How are the legs again.
+
+<sub>[June →](01-monday.md#june-1211) · [The last couple →](02-tuesday.md#june-2230)</sub>
+
+## Ruth 10:09
+
+*To Mags*
+
+I’m going to have to be home for tea after all. Could I ring you at lunch? I was going to ask you for a bed for four nights starting Thursday. Saturday’s the one I’d particularly like if you can’t do the lot.
+
+<sub>[← Ruth](01-monday.md#ruth-0819) · [Ruth →](03-wednesday.md#ruth-0942) · [Half past five →](01-monday.md#nina-1230)</sub>
+
+## Edie 10:16
+
+*Evening desk*
+
+Keep me room for all seven days of the new library hours, will you. I’d like people to be able to cut them out in one piece.
+
+Leave the eleven years off the bill for now. I’ve just done quite a long sum in the margin of my pad to get the fine on a book that may never have been a day late.
+
+*10:38 · To the branch librarian*
+
+What’s the latest I can come in to print something off my phone this Saturday, the 27th? And on Saturday 3 November? I’d like to give those times alongside the closing times.
+
+Separately, can you confirm that the same copy of the 1987 street directory has been out on one continuously renewed loan since 2018?
+
+Please don’t recall it on my account. If you’re able to pass a note on to the reader, here it is.
+
+> I’m Edie Lowe at the *Noobia Post*. I was born the year they brought your directory out. I’d love to know where it falls open.
+>
+> If you fancy talking to me for the paper, ring the Post and ask for Edie. I’m in every morning this week.
+
+<sub>[Edie →](01-monday.md#edie-2100) · [The good side →](03-wednesday.md#edie-1405)</sub>
+
+## Dev 10:35
+
+*Depot*
+
+Tried the reach. With my belt on I can just get the tips of my fingers to the near rail.
+
+<sub>[← Dev](01-monday.md#dev-0616) · [Dev →](02-tuesday.md#dev-1238) · [Two singles →](03-wednesday.md#gwen-1943)</sub>
+
+## Leon 11:40
+
+*Joke book*
+
+Fella in this morning with six foot of door frame. Little pencil marks up it, names, dates, couple of goes at spelling February.
+
+How much do you want off it?
+
+About nine years.
+
+(Both me. Give him a bit longer over the nine years.)
+
+Got thinking how tall I’d have been the last time I could go downstairs behind the settee.
+
+*12:06 · To Mum*
+
+When I used to do the stairs for company did I ever come back up with anything? I’ve got a very clear picture of myself coming back up with a tin of peaches
+
+*12:11 · To Yusuf*
+
+Can I have the long table up there tonight and something to go over it right down to the floor on the audience side? I’ll come in at seven and do it
+
+<sub>[Leon →](01-monday.md#leon-1849) · [From the front row →](01-monday.md#june-1211)</sub>
+
+## Vic 12:03
+
+*To Fran*
+
+Love have you got music arranged for when we take our break at the reception
+
+*12:06*
+
+What I meant to ask you was will you have a dance with me
+
+<sub>[Vic →](01-monday.md#vic-1925) · [From the front row →](02-tuesday.md#vic-0812)</sub>
+
+## June 12:11
+
+*To Leon*
+
+Pretty sure it was peaches as my line was I did say in juice Leon
+
+I had to wait till you were nearly all the way back up
+
+Do you need me for that
+
+<sub>[← June](01-monday.md#june-0918) · [June →](02-tuesday.md#june-2230) · [From the front row →](01-monday.md#leon-2335)</sub>
+
+## Nina 12:30
+
+*Back of the rent notice · pencil*
+
+190 × 12 = 2,280
+
+~~Room to let~~  
+Large double, Bell Street, above the laundrette. Two windows. There’s a basin in the room with a little cupboard underneath. I’ll leave the long mirror if you want it.
+
+You’d be sharing with me. I’m Nina, 32, I make teeth. I play darts for the Anchor.
+
+Three friends come round for tea most Thursdays. They all used to live here. You’d be very welcome to eat with us.
+
+~~Thursday’s a good evening to come and see the room as you can meet everybody.~~
+
+I can get home by half five any day except Thursday.
+
+*12:37 · To Ben*
+
+Yes, stay till Thursday afternoon. Give me 45 for the three nights. I’ve no idea what the going rate is.
+
+Have I got the right end of this about Thursday? Is Ruth expecting to come here?
+
+<sub>[← Nina](01-monday.md#nina-0754) · [Nina →](01-monday.md#nina-1328) · [Half past five →](01-monday.md#ben-1846) · [Three nights →](01-monday.md#ben-0741)</sub>
+
+## Sal 13:06
+
+*To Rina*
+
+I can do Wednesday at two if that suits. Keep the sign for me please and any little bits you swept up with it.
+
+*13:18 · Voice memo · van*
+
+You’ll hear it when I take my thumb off.
+
+*[Over the idle, a high, busy little rattle. It stops. Starts again.]*
+
+That’s the key to 3B dancing on the tin tongue you stub your cigarette out on.
+
+I’d like to invite the lady on the previous recording to come down here in her own time and take the dashboard out, as she so strongly recommends.
+
+*[Engine cuts.]*
+
+I took it off the bunch to give it back to Nina.
+
+What happened was I got up there half an hour early that Thursday and had such a lovely half hour I thought I’d try for forty minutes the week after.
+
+<sub>[Sal →](01-monday.md#sal-1324) · [The long way back →](01-monday.md#sal-1324)</sub>
+
+## Sal 13:24
+
+*To Nina*
+
+Fancy going out for breakfast Thursday, you and me? I could meet you downstairs.
+
+*13:27*
+
+Just to save us another six Thursdays I mean a date.
+
+<sub>[← Sal](01-monday.md#sal-1306) · [Sal →](01-monday.md#sal-1329) · [The long way back →](01-monday.md#nina-1328)</sub>
+
+## Nina 13:28
+
+*To Sal*
+
+Oh thank God
+
+Yes. Seven downstairs by Rina’s? I’d like time to walk a bit with you before work.
+
+*13:34*
+
+Twice I’ve taken my hair down specially to answer the door to you
+
+<sub>[← Nina](01-monday.md#nina-1230) · [Nina →](01-monday.md#nina-1638) · [The long way back →](01-monday.md#sal-1329)</sub>
+
+## Sal 13:29
+
+*To Nina*
+
+Seven by Rina’s, yes
+
+*13:35*
+
+Remember when I went all the way home for a long screwdriver
+
+*13:36*
+
+That was to change my blouse
+
+<sub>[← Sal](01-monday.md#sal-1324) · [Sal →](01-monday.md#sal-1850) · [The long way back →](04-thursday.md#sal-2218)</sub>
+
+## Gwen 16:21
+
+*Caption saved on phone*
+
+*Six triangles of egg and cress on a blue willow plate.*
+
+The three nearest the spout are Dad’s. He leaves the little brown crash helmets on the cress.
+
+I took this in the kitchen while I tried to remember whether we still kiss hello.
+
+Dad had my Yvonne round.
+
+I’m quite good at leaving the my off when I’m talking.
+
+<sub>[← Gwen](01-monday.md#gwen-0806) · [Gwen →](03-wednesday.md#gwen-1943) · [An extra turn →](03-wednesday.md#gwen-1943)</sub>
+
+## Nina 16:38
+
+*Groceries*
+
+washing powder  
+milk  
+thick white  
+the little tin of peaches in syrup  
+check we’ve got a tin opener
+
+<sub>[← Nina](01-monday.md#nina-1328) · [Nina →](02-tuesday.md#nina-0941)</sub>
+
+## Kit 17:05
+
+*School journal*
+
+In my film seven fish get in a lift to go up to see what’s for tea.
+
+They have to go up seven times because they all want to press UP. If the light’s on already you’re only touching it.
+
+You might think well why can’t they swim up.
+
+I can go up the stairs.
+
+*On the back of the aquarium, in pencil*
+
+SOUND
+
+**Doors opening**  
+The noise the big wardrobe did last night. I’ve tried it fast and slow. On the phone you can hear my sleeve.
+
+**Ding**  
+Teaspoon on the glass. Fill it up to the bottom of the tape.
+
+**Doors shutting**  
+Same noise. You can use a noise as many times as you like once you’ve got it.
+
+<sub>[Kit →](01-monday.md#kit-1834) · [Take two →](01-monday.md#kit-1834)</sub>
+
+## Kit 18:34
+
+*Voice message to Dad*
+
+Dad is ten past six tomorrow when you get here or when we start because I want to show you the bit where they all go down the outside and you have to watch it twice to see what the yellow one does.
+
+<sub>[← Kit](01-monday.md#kit-1705) · [Kit →](02-tuesday.md#kit-1817) · [Take two →](03-wednesday.md#ben-0806)</sub>
+
+## Ben 18:46
+
+*To Leon and Sal*
+
+I’ve just done something marvellous
+
+I got out of the pool and had my shower and dried myself and I’d got as far as one sock when I thought I’d quite like another swim
+
+So I went back in
+
+*18:49*
+
+Getting the trunks back on was a bad moment
+
+<sub>[← Ben](01-monday.md#ben-0826) · [Ben →](03-wednesday.md#ben-0806) · [Half past five →](01-monday.md#leon-1849)</sub>
+
+## Leon 18:49
+
+*To Ben and Sal*
+
+You want two pairs mate I can’t keep doing all your thinking for you
+
+<sub>[← Leon](01-monday.md#leon-1140) · [Leon →](01-monday.md#leon-2335) · [Half past five →](01-monday.md#sal-1850)</sub>
+
+## Sal 18:50
+
+*To Ben and Leon*
+
+Well Ben you’ll have to start taking a second pair. I realise this means going up a size in plastic bag.
+
+<sub>[← Sal](01-monday.md#sal-1329) · [Sal →](03-wednesday.md#sal-1412) · [Half past five →](03-wednesday.md#ruth-2238)</sub>
+
+## Vic 19:25
+
+*Singing practice diary*
+
+F below middle C  
+13 seconds by the clock  
+16 by me
+
+Got an order for one loose stem on the hour right up to closing. Paid in full.
+
+From eleven to twelve I carried a carnation in my left hand. One of my own. Wanted to see how much of a nuisance it was.
+
+You can make change. You can tie a bow if you get the stem well back in the fork of your thumb. You can’t get your coat off.
+
+You can if you take the flower in your teeth.
+
+By twelve I’d squeezed a good inch of the stalk flat. Cut it off above there and now it’s just the height for the little milk bottle.
+
+<sub>[← Vic](01-monday.md#vic-1203) · [Vic →](02-tuesday.md#vic-0812)</sub>
+
+## Edie 21:00
+
+*Back of the shopping list*
+
+Had a go at putting down in order all the addresses I’ve lived at.
+
+There’s one where I can get all the way downstairs with a leaking bin bag and out through two lots of doors and I still can’t tell you what street I’m on.
+
+<sub>[← Edie](01-monday.md#edie-1016) · [Edie →](02-tuesday.md#edie-1000) · [The good side →](03-wednesday.md#edie-2137)</sub>
+
+## Leon 23:35
+
+*Joke book*
+
+Expenses
+
+Peach halves in syrup   1.65  
+Peach halves in juice   1.85
+
+Got a laugh going down. Quite a long one for the difficulty I had getting the last bit of my head to go.
+
+Mum came in beautifully on the way up. I DID SAY IN JUICE LEON all in one go as if she’d already had the best part of the evening out of me.
+
+Big laugh. Down again.
+
+Second time up I let them see the tin first. Got it just clear of the table and turned it very slowly till they got round to IN JUICE.
+
+Actual applause for the tin.
+
+Gave it a little bow and got some more.
+
+~~Come up and say something about the price difference~~
+
+Finish there. Can get out on hands and knees at the back if Yusuf shifts the empties.
+
+<sub>[← Leon](01-monday.md#leon-1849) · [Leon →](02-tuesday.md#leon-0110) · [From the front row →](01-monday.md#vic-1203)</sub>
 
 ---
 
-[All stories](../README.md)　·　[Tuesday →](02-tuesday.md)
+[Parallel Stories](../README.md) · [Tuesday →](02-tuesday.md)

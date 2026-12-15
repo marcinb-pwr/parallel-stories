@@ -15,7 +15,7 @@ python3 author/story.py brief ben  --at 2029-10-22T07:46+02:00
 
 Open a fresh task for each writer. Give **nina** the first output and **ben** the second. Ask both the same question.
 
-> What, if anything, do you put in writing before breakfast? Return just what survives.
+> What, if anything, do you put in writing in the next five minutes? Return just what survives.
 
 Read the two replies together. Neither writer needs to see the other’s account. For another coding client, add `--prompt` to print the same agent’s instructions with the personal brief.
 
@@ -42,14 +42,14 @@ For a new incident, let **world-events** collect the facts and **story-graph** r
 ## Ask the graph
 
 ```sh
-python3 author/story.py events sofa
-python3 author/story.py graph sofa --history
+python3 author/story.py events case
+python3 author/story.py graph case --history
 python3 author/story.py graph flat-3b --at 2029-10-28T13:00+01:00
-python3 author/story.py graph ben --at 2029-10-22T20:00+02:00
-python3 author/story.py graph ben --at 2029-10-22T20:00+02:00 --as ruth
+python3 author/story.py graph case --at 2029-10-28T01:17+01:00
+python3 author/story.py graph case --at 2029-10-28T01:17+01:00 --as dev
 ```
 
-The last two queries give different answers. The world puts Ben in room 26. Ruth thinks he’s at 3B. After she sees the photograph, her view loses the lodging claim. It gains a new one when she speaks to Ben. A missing relationship means **unknown**. A personal view can be wrong or out of date.
+The last two queries give different answers. The world puts the suitcase in a locker. Dev last saw it at the station. When the woman returns without it he can drop the claim that she is carrying it. He still has no way to locate it more precisely. A missing relationship means **unknown**. A personal view can be wrong or out of date.
 
 Leave out the entity ID to inspect all relationships. Add `--dot` for a Graphviz diagram. For example, with Graphviz installed, run `python3 author/story.py graph flat-3b --dot | dot -Tsvg -o flat.svg`. The graph is rebuilt from the records on every invocation.
 
@@ -62,18 +62,18 @@ These are the four editable records. Keep one JSON object per line in each JSONL
 - [observations.jsonl](world/observations.jsonl) records who learnt, inferred or remembered something, with `id`, `at`, `source` and `views`. A view is a short second-person brief keyed by writer ID. This file may cite a diary. Its rows can update only personal graphs.
 - [changes.jsonl](world/changes.jsonl) records directed relationships. Each change names the evidence in `record`, one `view` (world or a writer), an `op` and the triple `from`, `rel`, `to`. Personal changes need that writer’s view on the source record. The cast baseline supplies the initial relationships.
 
-Here are two real changes supported by the same event.
+Here are two changes to the record of who is carrying the case. Dev finds out later.
 
 ```jsonl
-{"record":"mon-hotel","view":"world","op":"set","from":"ben","rel":"staying-at","to":"room-26"}
-{"record":"mon-hotel","view":"ruth","op":"set","from":"ben","rel":"staying-at","to":"flat-3b"}
+{"record":"locker","view":"world","op":"remove","from":"case","rel":"held-by","to":"rider"}
+{"record":"return","view":"dev","op":"remove","from":"case","rel":"held-by","to":"rider"}
 ```
 
-Use `set` for a single current value of `at`, `held-by`, `lives-at` or `staying-at`. Use `add` for other relationships and `remove` to end a specific edge. Keep earlier records when things change. Each view advances independently. Leave unknowns open, including which returned key Gwen received.
+Use `set` for a single current value of `at`, `held-by`, `lives-at` or `staying-at`. Use `add` for other relationships and `remove` to end a specific edge. Keep earlier records when things change. History shows the removal of the old relationship when a set replaces it, even in a query for the previous holder. Each view advances independently. Leave possibilities open. Ruth’s guess about who found her swimming costume changes only her view.
 
 Order events and observations by elapsed time. At equal timestamps, confirmed events come first, then observations, each in file order. Changes for one record replay in file order. The cutoff is inclusive. We use **+02:00** before Sunday’s clock change and **+01:00** afterwards as an editorial convention. The two local readings of 01:17 are one hour apart.
 
-For the pilot, `at` means **established by**. Consult the [chronology](spoilers-week-01.md) for intervals. Where a source gives only a day or month, we generally use its end. These cutoffs avoid giving someone early knowledge. They do not claim a precise minute of occurrence. Keep later discoveries in their own records.
+In this edition, `at` means **established by**. Consult the [chronology](spoilers-week-01.md) for intervals. Where a source gives only a day or month, we generally use its end. These cutoffs avoid giving someone early knowledge. They do not claim a precise minute of occurrence. Keep later discoveries in their own records.
 
 After changing a record, run both checks and compare the affected views. The checks verify structure and history. The reviewer still needs to judge whether a person could actually know what a brief says.
 

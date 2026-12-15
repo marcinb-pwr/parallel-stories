@@ -1,177 +1,238 @@
-# Wednesday, 24 October
+# Wednesday · 24 October 2029
 
-*The viewing*　·　[All stories](../README.md)
+[← Tuesday](02-tuesday.md) · [Parallel Stories](../README.md) · [Thursday →](04-thursday.md)
 
-## Dev Shah
+## Dev 06:55
 
-**05:54 · booked on**
+*To Jan*
 
-Jan asked if the black one still had the white lips.
+Are you in first thing Sunday Jan
 
-**11:12 · Central**
+I’ve got the 6 late Saturday right through the hour we do twice. If you’re about when I get in will you get a picture of me handing my card in please with the office clock in it
 
-Jan asked what the black one was called. I said Number Two. She said, “Well, you lead a very full life, don't you, Dev.”
+Last time I went up to pay they wanted to know what I’d done with the original
 
-She's got the garden club charter on Saturday, back at ten that night. Can't do my turn even if she wanted to.
+They had the original
 
-<sub>[Dev · Thursday →](04-thursday.md#dev-shah)　·　[The Night Bus →](04-thursday.md#dev-shah)</sub>
+<sub>[← Dev](02-tuesday.md#dev-1238) · [Dev →](03-wednesday.md#dev-2008) · [Two singles →](07-sunday.md#dev-0117-first)</sub>
 
-## Ruth Moss
+## Ben 08:06
 
-*Draft to Mags · no subject*
+*To Ruth*
 
-I rang him. Station Hotel. Three nights at seventy-six a night. You can have a tooth out for that and come home in a taxi.
+Would you ask Kit if I can have a copy of the film on my phone please? I missed the bit with the yellow one. I kept turning round to look at her face.
 
-I asked why on earth he hadn't just gone to Nina's like he said. He kept trying to tell me something about the length of the sofa. There were children coming in the whole time asking to have things stapled.
+<sub>[← Ben](01-monday.md#ben-1846) · [Ben →](04-thursday.md#ben-1652) · [Take two →](02-tuesday.md#kit-1817)</sub>
 
-Then I heard him say, “Of course you can, sweetheart. Bring it here.” Just for a second, before I heard the clunk, I thought he was talking to me.
+## Ruth 09:42
 
-<sub>[Ruth · Thursday →](04-thursday.md#ruth-moss)　·　[A Week Apart →](#ben-moss)</sub>
+*Staff group*
 
-## Ben Moss
+The board’s going on the end wall by the lockers. I’m putting all the little ads back up barring anything with a date on that’s gone by.
 
-*Playing field. Black-headed gulls, 38 in winter plumage. One ringed.*
+Whoever’s selling the bunk beds I’ve got your bottom bunk in my office. I thought it was two separate photos and tore it getting the pin out. I’ll mend it.
 
-A child brought me a book she'd made about a family of erasers. Each time you turn the page they're a little smaller. At the end there's a tiny bit of grey fluff glued to the paper.
+<sub>[← Ruth](01-monday.md#ruth-1009) · [Ruth →](03-wednesday.md#ruth-2238)</sub>
 
-I think Ruth was crying when I got back to the phone. I told her I was all right for money. It cost me quite a bit of effort to say it so I was disappointed when it seemed to make things worse.
+## June 10:30
 
-*21:30. Room 26.*
+*In an envelope under the shop door*
 
-Packed. Thursday we eat at Nina's. Will try to be the last one to leave.
+Dear Upstairs,
 
-<sub>[Ben · Thursday →](04-thursday.md#ben-moss)　·　[A Week Apart →](04-thursday.md#ruth-moss)</sub>
+My friend is coming in from the coast on Saturday and I’ve promised to take her up to see what’s left of the old hall over the wash. We both used to go there.
 
-## June Park
+It was only when I put the phone down I remembered they’re your stairs.
 
-*24 October · 2027*  
-First day at the new chess club. Three men showed me how a clock works.
+Could one of you let us in about three on Saturday afternoon please? We’d be quite happy to go as far as the landing and come down again. There’s no question of wanting to see inside anybody’s flat.
 
-*2029*  
-Six chairs in the inspector's photograph. Powder blue with holes punched in the seats for the rain to run out. Outside number 22 all in a row, plain as day. Dated 9 June.
+I’m June Park, you might know me by the big green shopping trolley. My number’s on the back.
 
-I sent it to Dot. She rang back and said, “Oh, June. There's my little shopping bag.”
+Yours sincerely  
+June Park
 
-There it is. Hanging off the end one. A pineapple sticking out of it.
+*Over*
 
-<sub>[June · Thursday →](04-thursday.md#june-park)　·　[Waiting Since March →](#edie-lowe)</sub>
+Would you give me a ring even if it’s no as I can then arrange something else for the afternoon.
 
-## Edie Lowe
+<sub>[← June](02-tuesday.md#june-2230) · [June →](05-friday.md#june-2115) · [The last couple →](03-wednesday.md#sal-1412)</sub>
 
-*Right · PILOT SCHEME FOR LONGER LIBRARY HOURS*
+## Edie 11:10
 
-Patrick let me have the Bell Street inspection report provided I covered up the faces of the children. He's circled the six seats in yellow. He's also circled a litter bin in case I want to do a piece about that.
+*Reporter’s pad*
 
-Callum spotted his left knee while I was trying to find the blur tool on the new laptop. He knew it by the sticking plasters, two laid across each other like a multiplication sign.
+Envelope to me at work. No name. Photocopy, Bell Street, odds only, piece snipped out.
 
-“Mum, that's cup day. I was sick in that bin.”
+*This is the side you could walk down*
 
-<sub>[Edie · Thursday →](04-thursday.md#edie-lowe)　·　[Waiting Since March →](04-thursday.md#june-park)　·　[First Refusal →](04-thursday.md#edie-lowe)</sub>
+There was pavement on both sides in ’87. I was born in ’87. Find something we can reproduce that shows the pavements before getting clever about this.
 
-## Leon Park
+Between 9 and 11 was the way up to the flats over the shops. No entry for it on the sheet. Two steps down off the pavement to a door with a letter box level with my chin.
 
-*At lunch, quiet enough to do the mirrors*
+That’s about as near as I can get to a date for the door.
 
-Bloke in the chair says what's the difference between a barber and a hairdresser. I say about twenty quid. Bloke says well which have I just had.
+<sub>[← Edie](02-tuesday.md#edie-1000) · [Edie →](03-wednesday.md#edie-1405) · [The good side →](01-monday.md#edie-1016)</sub>
 
-I enjoyed that. Didn't rush to fill in the gap.
+## Nina 12:21
 
-*After closing*
+*To Olek*
 
-Girl from the laundry wants the woman from the bus stop's number. Said I'd ask Mum first. Girl said, “God, are you two related?”
+Go ahead with this please. Put my number along the bottom a few times so they can tear one off.
 
-As if I'd done it on purpose.
+> **SINGLE ROOM · BELL STREET**
+>
+> Monday, Tuesday and Wednesday nights, 48 for the three. Looking for the same person most weeks. You can leave things in the chest of drawers between stays.
+>
+> Above the laundrette. If you’re in town this week and want a look I can be home by half five.
+>
+> Nina
 
-<sub>[Leon · Thursday →](04-thursday.md#leon-park)　·　[Table 14 →](#bea-costa)</sub>
+<sub>[← Nina](02-tuesday.md#nina-0941) · [Nina →](03-wednesday.md#nina-1816) · [Three nights →](04-thursday.md#leon-2301)</sub>
 
-## Bea Costa
+## Bea 12:35
 
-*Ticket 631 · felt pen, bleeds through*
+*Pinned to a school menu with a brass laundry pin*
 
-1. Kitchen. Mum reading page 6 of my comic. The two girls are in the shoe shop deciding who gets to wear the trainers home.
-2. On the page the mum is saying **I HAD GOOD LEGS ONCE. ASK ANYBODY.**
-3. My actual mum saying “That's me.” Same pose, same folded arms, even the little bit of belly sitting on them.
-4. Empty kitchen. Both of us chasing Nico.
+For the one who gets the ends
 
-*On the back* — He sold her the one with the bad staples for 80p. She's put the receipt in as a bookmark. Between 6 and 7.
+I’ll leave lunch alone.
 
-<sub>[Bea · Thursday →](04-thursday.md#bea-costa)　·　[Table 14 →](04-thursday.md#bea-costa)</sub>
+You can borrow her as often as you like. If you’re going to make her taller remember to move the bottom of her skirt down too please as I’ve had a lot of trouble getting it that length.
 
-## Kit Moss
+*A girl going away from us, a laundry basket riding high on her left hip. There’s a run in her tights just starting up out of the heel of her right shoe.*
 
-*For school*
+*The basket is in black pen on a flap of greaseproof paper.*
 
-A moth can hear with its tummy. Some can.
+↑ lift
 
-*Folded bit*
+See where her left foot is? Practically in the middle under her chin. I used to put the feet miles apart so you could see both shoes.
 
-Did a test flood with blue sweet wrappers over the lens. Everyone looks extremely dead which is good except for the fish.
+I thought I’d have to do something about that arm once I took the basket away but I’ve got film of me doing it empty.
 
-Mum made me a moth the size of my thumbnail out of the brown paper inside a box of chocolates. If you hold a torch behind it you can see all the little lines where the chocolate used to be. We ate the rest of the box so I'd have spares.
+Also when I ring up who shall I ask for?
 
-<sub>[Kit · Thursday →](04-thursday.md#kit-moss)　·　[The Hotel with Stairs →](04-thursday.md#kit-moss)</sub>
+Bea
 
-## Vic Russo
+<sub>[← Bea](02-tuesday.md#bea-1846) · [Bea →](04-thursday.md#bea-1315) · [The good side →](04-thursday.md#bea-1315)</sub>
 
-*Upstairs at the Anchor. Door shut. Twice through in G.*
+## Edie 14:05
 
-> If you get to the river you've gone too far  
-> Stay where you are, love, stay where you are
+*To the librarian*
 
-I can hear a little click in my throat between the two stays. Moira says leave it, it'll do for a catch in the voice.
+Would you pass one more along for me, please? After this I’ll leave you in peace.
 
-Someone down the hall was playing the bass part by the third go. I opened the door and there was Sal on an upturned beer crate with the neck of her bass sticking through the banisters.
+> If it was you who sent me Bell Street, thank you. I’ve kept it to myself.
+>
+> I’ve been up and down that street a few times this morning in my head and it’s just occurred to me to ask which end you started from.
+>
+> Edie Lowe, *Noobia Post*
 
-She asked what Fran said when I told her.
+<sub>[← Edie](03-wednesday.md#edie-1110) · [Edie →](03-wednesday.md#edie-2137) · [The good side →](04-thursday.md#edie-0945)</sub>
 
-I said it was to be a surprise. Sal turned the machine head on the big string half a turn and asked again.
+## Sal 14:12
 
-<sub>[Vic · Thursday →](04-thursday.md#vic-russo)　·　[Two Little Windows →](#sal-haddad)</sub>
+*To Nina*
 
-## Sal Haddad
+Just slid a letter under your door. June Park to Dear Upstairs, care of the laundry. Got a corner of it caught on the strip of carpet there, sorry.
 
-*Anchor car park · engine off*
+<sub>[← Sal](01-monday.md#sal-1850) · [Sal →](04-thursday.md#sal-0806) · [The last couple →](03-wednesday.md#nina-1816)</sub>
 
-Oh, I wish I'd kept my gob shut. He had this lovely sound coming out of him, Vic, as if you'd gone into a shed for a screwdriver and there was a cello in there.
+## Kit 16:30
 
-Fran rang me in July to ask if I could get him to leave the kit halfway through the reception. Said there's a picture of her at every age from about two, dancing on somebody else's feet with her dad in the background keeping time.
+*Two strips of paper held together with a hair grip*
 
-I promised her. And then I bloody well worked out the bass part.
+NO EATING IN THE LIFT ●
 
-<sub>[Sal · Thursday →](04-thursday.md#sal-haddad)　·　[Two Little Windows →](04-thursday.md#vic-russo)</sub>
+NO EATING IN THE LIFT
 
-## Gwen Okafor
+<sub>[← Kit](02-tuesday.md#kit-1817) · [Kit →](04-thursday.md#kit-1415) · [Take two →](04-thursday.md#kit-1415)</sub>
 
-*IMG 4817 · Two chocolate biscuits touching at one corner*
+## Nina 18:16
 
-The front room at 3B has a lovely long window and an orange stripe coming through a thin coat of paint. From the window you can see people at the bus stop taking pictures of a patch of bare pavement.
+*Outgoing call to the number on June’s letter*
 
-Nina let me lie down on the floor to try out the noise from the dryers. We ended up lying there side by side. There was a zip going round in one of them.
+Hello June, Nina Baran here from upstairs. I’ll come down and meet you both outside the laundrette at three on Saturday. I’d quite like you to show me where the hall began. I’ve been trying to work it out from the windows.
 
-“Who else has a key?” I asked.
+<sub>[← Nina](03-wednesday.md#nina-1221) · [Nina →](04-thursday.md#nina-0804) · [The last couple →](01-monday.md#nina-0742)</sub>
 
-She ticked them off on her fingers, looking straight up at the ceiling. At the end she put her thumb and her little finger together and lay there looking through the hole.
+## Vic 19:03
 
-She'll let me know on Friday.
+*Singing practice diary*
 
-<sub>[Gwen · Thursday →](04-thursday.md#gwen-okafor)　·　[Double Eight →](#nina-baran)</sub>
+Got the box step off a fellow on my phone. Watched him from the waist down for a good twenty minutes before I thought to turn the sound up.
 
-## Nina Baran
+I can get round the box quite nicely singing along with him.
 
-**Potential monthly income** · 510, bills included
+As soon as I count out loud my right foot goes down on every ONE where the bass drum ought to be.
 
-**Potential monthly saving** · 15 if we cancel the property channel
+<sub>[← Vic](02-tuesday.md#vic-1610) · [Vic →](04-thursday.md#vic-1600) · [From the front row →](04-thursday.md#vic-1600)</sub>
 
-Gwen and I lay there a good quarter of an hour. She asked if I'd ever had anybody come in when I wasn't expecting it.
+## Gwen 19:43
 
-Last winter I had flu and woke up to find Sal sitting on the floor sorting all my loose change into little heaps. She'd been to get me some juice. She sat there counting till I fell asleep again.
+*Caption saved on phone*
 
-I said yes.
+*The cuff of a white mac on the maternity bench. A little loaf of bread peeping out of it, heel first.*
 
-**23:08** · Sent round a message asking everybody to bring their keys tomorrow. Leon thinks we've been burgled.
+Same Back in ten minutes ticket as the cardigan. I turned it over and there’s the extension for Phlebotomy in pencil. They’ll all be home with their feet up by now.
 
-<sub>[Nina · Thursday →](04-thursday.md#nina-baran)　·　[Double Eight →](04-thursday.md#gwen-okafor)</sub>
+For a good six months after we finished I was on the lookout everywhere I went for things Yvonne would find funny.
+
+I got quite cunning at it. If I sent the picture straight off there was always the possibility of just getting a little face back and that would be it for the evening.
+
+If I put Guess what I’ve just seen on the bus we’d have at least one extra turn each.
+
+*19:51 · To Yvonne*
+
+Can I take you out for breakfast on Sunday when I come off nights?
+
+*19:53*
+
+I mean on a date
+
+<sub>[← Gwen](01-monday.md#gwen-1621) · [Gwen →](06-saturday.md#gwen-1832) · [Two singles →](02-tuesday.md#dev-1238) · [An extra turn →](07-sunday.md#gwen-1023)</sub>
+
+## Dev 20:08
+
+*Noobia Fishkeepers · How do you get them to spread the tail for a photo?*
+
+I stick a bit of mashed pea on the glass just under the water line. Get yourself all set up for a side view and wait till he’s had the last little bit and backs up to see where it’s gone. You get the lot then, right out to the corners.
+
+Hold on I’ll do you one.
+
+*18 minutes later*
+
+Well I’ve got eleven of the back of his head.
+
+<sub>[← Dev](03-wednesday.md#dev-0655) · [Dev →](04-thursday.md#dev-0632)</sub>
+
+## Edie 21:37
+
+*Scrapbook · under a strip of iron-on hemming tape*
+
+I’d meant to let Callum’s trousers down after he’d gone to bed. In the end I knocked off at four and did the fitting properly, on my knees in front of him with my mouth full of pins.
+
+If you’ve got into the way of finishing your child’s sentences for him I can recommend this.
+
+<sub>[← Edie](03-wednesday.md#edie-1405) · [Edie →](04-thursday.md#edie-0945) · [The good side →](07-sunday.md#edie-1220)</sub>
+
+## Ruth 22:38
+
+*Draft to Mags · Tomorrow*
+
+I’ll bring my own big towel as I want to go swimming Friday morning.
+
+Mags I did a death today. Do you remember how good I used to be at going down a flight of stairs on my front?
+
+I found out at dinner time that if you sit up on the deep windowsill on the bakery stairs you can get both your legs out straight along it and there’s still room at the end for your cup. And the glass was lovely and warm on the side of my face and I let my mouth come open against it and that was me off for the best part of forty minutes.
+
+I did one where I’d been left there for the people coming up the stairs to find and one where I could just about see to get a good look at who’d done it, down in the bus queue presumably as that’s where I was looking. Then I did a long one where I had to get the window open. It’s got one of those little arms on it that only lets it go so far and I got quite a bit out of that.
+
+I can still get a lovely little run of spit down a single thread from my lip all the way to the ground.
+
+I thought towards the end of the last one I might try calling very quietly for Mum and it came out so loud I got up and went down a flight to listen.
+
+<sub>[← Ruth](03-wednesday.md#ruth-0942) · [Ruth →](04-thursday.md#ruth-0812) · [Half past five →](04-thursday.md#ruth-0812)</sub>
 
 ---
 
-[← Tuesday](02-tuesday.md)　·　[All stories](../README.md)　·　[Thursday →](04-thursday.md)
+[← Tuesday](02-tuesday.md) · [Parallel Stories](../README.md) · [Thursday →](04-thursday.md)
