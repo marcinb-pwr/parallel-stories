@@ -1,14 +1,16 @@
 # Parallel Stories
 
+[Eight rules for Parallel Stories](RULES.md)
+
 ## For a Week or So
 
 *Noobia, West Eagolia · Magnolia B · 22–28 October 2029*
 
 > Any chance I could have your sofa for a week or so?
 
-**[Begin on Monday →](week-01/01-monday.md)**
+Start with [a day](#days), [a story](#stories) or [a diary](#diaries). Read down the page to spend a day in Noobia. The links after each entry let you follow a writer or a story. Switch whenever you like.
 
-Read down the page to spend a day in Noobia. The small links after each entry let you stay with one writer or follow a story into somebody else’s diary. You can change course at any point.
+## Days
 
 [Monday](week-01/01-monday.md) · [Tuesday](week-01/02-tuesday.md) · [Wednesday](week-01/03-wednesday.md) · [Thursday](week-01/04-thursday.md) · [Friday](week-01/05-friday.md) · [Saturday](week-01/06-saturday.md) · [Sunday](week-01/07-sunday.md)
 
